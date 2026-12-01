@@ -16,16 +16,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de conceptos fundamentales de elasticidad. Objetivo: Manejar el tensor de tensiones y el de deformaciones, calcular el vector tensión sobre un plano, obtener tensiones y direcciones principales y relacionar tensiones con deformaciones por la ley de Hooke. La elasticidad describe lo que ocurre dentro del sólido."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un punto del sólido se describe por las tensiones que actúan sobre las caras de un elemento infinitesimal; el equilibrio de momentos obliga a que las…",
+"say": "Mira esta figura del tema. Un punto del sólido se describe por las tensiones que actúan sobre las caras de un elemento infinitesimal; el equilibrio de momentos obliga a que las tangenciales sean iguales."
+},
+{
+"t": "mapa",
+"head": "Conceptos fundamentales de…",
 "items": [
-"Objetivo: Manejar el tensor de tensiones y el de deformaciones, calcular el vector tensión…",
+"Objetivo: Manejar el tensor de tensiones y el de deformaciones, calcular el…",
 "La elasticidad describe lo que ocurre dentro del sólido.",
-"En un punto, el estado tensional se guarda en el tensor de tensiones [σ], una matriz simétrica…"
+"En un punto, el estado tensional se guarda en el tensor de tensiones [σ], una…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Manejar el tensor de tensiones y el de deformaciones, calcular el vector tensión sobre un plano, obtener tensiones y direcciones principales y relacionar tensiones con deformaciones por la ley de Hooke. La segunda: la elasticidad describe lo que ocurre dentro del sólido. Y la tercera: en un punto, el estado tensional se guarda en el tensor de tensiones [σ], una matriz simétrica 3×3 (τ_{ij}=τ_{ji}, por equilibrio de momentos)."
+"say": "La primera idea es esta: objetivo: Manejar el tensor de tensiones y el de deformaciones, calcular el vector tensión sobre un plano, obtener tensiones y direcciones principales y relacionar tensiones con deformaciones por la ley de Hooke. La segunda: la elasticidad describe lo que ocurre dentro del sólido. Y la tercera: en un punto, el estado tensional se guarda en el tensor de tensiones [σ], una matriz simétrica 3×3 (τ_{ij}=τ_{ji}, por equilibrio de momentos).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Manejar el tensor de tensiones y el de deformaciones, calcular el vector tensión…",
+"La elasticidad describe lo que ocurre dentro del sólido.",
+"En un punto, el estado tensional se guarda en el tensor de tensiones [σ], una matriz simétrica…"
+]
 },
 {
 "t": "end",
@@ -55,16 +69,30 @@ window.REELS = [
 "say": "Vamos con el estado de tensión en un punto: el tensor de Cauchy. En un punto de un sólido cargado, cada plano que se imagine pasando por él soporta una tensión distinta: una parte perpendicular al plano ( normal, σ) y otra paralela ( tangencial, τ). Toda esa información se resume en el tensor de tensiones [σ]."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "El estado de tensión en un…",
 "items": [
-"En un punto de un sólido cargado, cada plano que se imagine pasando por él soporta una tensión…",
+"En un punto de un sólido cargado, cada plano que se imagine pasando por él…",
 "Toda esa información se resume en el tensor de tensiones [σ].",
-"Si se conocen las tres tensiones sobre tres planos perpendiculares, se conoce la de cualquier…"
+"Si se conocen las tres tensiones sobre tres planos perpendiculares, se conoce…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un punto de un sólido cargado, cada plano que se imagine pasando por él soporta una tensión distinta: una parte perpendicular al plano ( normal, σ) y otra paralela ( tangencial, τ). La segunda: toda esa información se resume en el tensor de tensiones [σ]. Y la tercera: si se conocen las tres tensiones sobre tres planos perpendiculares, se conoce la de cualquier otro plano con t^{n}=[σ]n."
+"say": "La primera idea es esta: en un punto de un sólido cargado, cada plano que se imagine pasando por él soporta una tensión distinta: una parte perpendicular al plano ( normal, σ) y otra paralela ( tangencial, τ). La segunda: toda esa información se resume en el tensor de tensiones [σ]. Y la tercera: si se conocen las tres tensiones sobre tres planos perpendiculares, se conoce la de cualquier otro plano con t^{n}=[σ]n.",
+"_head": "En pocas ideas",
+"_items": [
+"En un punto de un sólido cargado, cada plano que se imagine pasando por él soporta una tensión…",
+"Toda esa información se resume en el tensor de tensiones [σ].",
+"Si se conocen las tres tensiones sobre tres planos perpendiculares, se conoce la de cualquier…"
+]
 },
 {
 "t": "end",
@@ -94,16 +122,22 @@ window.REELS = [
 "say": "Vamos con el círculo de Mohr: girar sin fórmulas. Al girar los ejes un ángulo θ, las componentes cambian siguiendo una circunferencia : centro en (σ_{x}+σ_{y})/2 y radio R=√(((σ_{x}-σ_{y})/2)^{2}+τ_{xy}^{2}). Sus extremos son las tensiones principales σ_{1,2}=centro± R (donde τ=0); el punto más alto es la cortante máxima =R."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El círculo de Mohr: girar sin…",
 "items": [
-"Al girar los ejes un ángulo θ, las componentes cambian siguiendo una circunferencia : centro…",
-"Sus extremos son las tensiones principales σ_{1,2}=centro± R (donde τ=0); el punto más alto es…",
+"Al girar los ejes un ángulo θ, las componentes cambian siguiendo una…",
+"Sus extremos son las tensiones principales σ_{1,2}=centro± R (donde τ=0); el…",
 "El ángulo en el círculo es el doble que el real (2θ)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: al girar los ejes un ángulo θ, las componentes cambian siguiendo una circunferencia : centro en (σ_{x}+σ_{y})/2 y radio R=√(((σ_{x}-σ_{y})/2)^{2}+τ_{xy}^{2}). La segunda: sus extremos son las tensiones principales σ_{1,2}=centro± R (donde τ=0); el punto más alto es la cortante máxima =R. Y la tercera: el ángulo en el círculo es el doble que el real (2θ)."
+"say": "La primera idea es esta: al girar los ejes un ángulo θ, las componentes cambian siguiendo una circunferencia : centro en (σ_{x}+σ_{y})/2 y radio R=√(((σ_{x}-σ_{y})/2)^{2}+τ_{xy}^{2}). La segunda: sus extremos son las tensiones principales σ_{1,2}=centro± R (donde τ=0); el punto más alto es la cortante máxima =R. Y la tercera: el ángulo en el círculo es el doble que el real (2θ).",
+"_head": "En pocas ideas",
+"_items": [
+"Al girar los ejes un ángulo θ, las componentes cambian siguiendo una circunferencia : centro…",
+"Sus extremos son las tensiones principales σ_{1,2}=centro± R (donde τ=0); el punto más alto es…",
+"El ángulo en el círculo es el doble que el real (2θ)."
+]
 },
 {
 "t": "end",
@@ -169,6 +203,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con ley de Hooke y constantes elásticas."
+},
+{
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En el tramo elástico, la pendiente es el módulo de Young E; la deformación transversal es −ν veces la longitudinal (módulo de Poisson).",
+"say": "Mira esta figura del tema. En el tramo elástico, la pendiente es el módulo de Young E; la deformación transversal es −ν veces la longitudinal (módulo de Poisson)."
 },
 {
 "t": "tex",
@@ -287,16 +329,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Convocatoria de junio de 2023, parcial 1, problema 1) En un punto en tensión plana, σ_{x}=-4000 Pa, σ_{y}=2500 Pa y τ_{xy}=2800 Pa. Girando el elemento un ángulo α antihorario resulta σ_{x'}=2000 Pa."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Convocatoria de junio de 2023, parcial 1, problema 1) En un punto en tensión plana…",
+"Enunciado (Convocatoria de junio de 2023, parcial 1, problema 1) En un punto en…",
 "Girando el elemento un ángulo α antihorario resulta σ_{x'}=2000 Pa.",
-"Con 0^{°}<α<90^{°}, determinar: a) σ_{y'}; b) tensiones y direcciones principales; c) el…"
+"Con 0^{°}<α<90^{°}, determinar: a) σ_{y'}; b) tensiones y direcciones…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Convocatoria de junio de 2023, parcial 1, problema 1) En un punto en tensión plana, σ_{x}=-4000 Pa, σ_{y}=2500 Pa y τ_{xy}=2800 Pa. La segunda: girando el elemento un ángulo α antihorario resulta σ_{x'}=2000 Pa. Y la tercera: con 0^{°}<α<90^{°}, determinar: a) σ_{y'}; b) tensiones y direcciones principales; c) el ángulo α; d) τ_{x'y'}. ✓ Ver solución paso a paso a) Por la invariancia de la traza, sin calcular nada más: σ_{x'}+σ_{y'}=σ_{x}+σ_{y}=-4000+2500=-1500 ⇒ σ_{y'}=-1500-2000=-3500 Pa b) Centro y radio del círculo de Mohr: c=(σ_{x}+σ_{y})/2=-750 Pa, R=√(((-4000-2500)/2)^{2}+2800^{2})=√(3250^{2}+2800^{2})=4289,8 Pa σ_{1}=-750+4289,8=3539,8 Pa, σ_{2}=-750-4289,8=-5039,8 Pa tan2θ_{p}=(2τ_{xy})/(σ_{x}-σ_{y})=5600/(-6500)=-0,8615 ⇒ 2θ_{p}=139,26^{°} ⇒ θ_{p}=69,63^{°} para σ_{1}, y θ_{p}+90^{°}=159,63^{°} para σ_{2}."
+"say": "La primera idea es esta: enunciado (Convocatoria de junio de 2023, parcial 1, problema 1) En un punto en tensión plana, σ_{x}=-4000 Pa, σ_{y}=2500 Pa y τ_{xy}=2800 Pa. La segunda: girando el elemento un ángulo α antihorario resulta σ_{x'}=2000 Pa. Y la tercera: con 0^{°}<α<90^{°}, determinar: a) σ_{y'}; b) tensiones y direcciones principales; c) el ángulo α; d) τ_{x'y'}. ✓ Ver solución paso a paso a) Por la invariancia de la traza, sin calcular nada más: σ_{x'}+σ_{y'}=σ_{x}+σ_{y}=-4000+2500=-1500 ⇒ σ_{y'}=-1500-2000=-3500 Pa b) Centro y radio del círculo de Mohr: c=(σ_{x}+σ_{y})/2=-750 Pa, R=√(((-4000-2500)/2)^{2}+2800^{2})=√(3250^{2}+2800^{2})=4289,8 Pa σ_{1}=-750+4289,8=3539,8 Pa, σ_{2}=-750-4289,8=-5039,8 Pa tan2θ_{p}=(2τ_{xy})/(σ_{x}-σ_{y})=5600/(-6500)=-0,8615 ⇒ 2θ_{p}=139,26^{°} ⇒ θ_{p}=69,63^{°} para σ_{1}, y θ_{p}+90^{°}=159,63^{°} para σ_{2}.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Convocatoria de junio de 2023, parcial 1, problema 1) En un punto en tensión plana…",
+"Girando el elemento un ángulo α antihorario resulta σ_{x'}=2000 Pa.",
+"Con 0^{°}<α<90^{°}, determinar: a) σ_{y'}; b) tensiones y direcciones principales; c) el…"
+]
 },
 {
 "t": "end",
@@ -326,16 +374,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de criterios de plasticidad y de rotura. Objetivo: Calcular la tensión equivalente de von Mises y de Tresca a partir del estado tensional y comprobar si un punto plastifica o rompe. Los ensayos dan un único número, el límite elástico σ_{e} en tracción simple."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Criterios de plasticidad y de…",
 "items": [
-"Objetivo: Calcular la tensión equivalente de von Mises y de Tresca a partir del estado…",
+"Objetivo: Calcular la tensión equivalente de von Mises y de Tresca a partir del…",
 "Los ensayos dan un único número, el límite elástico σ_{e} en tracción simple.",
 "Pero en una pieza real el estado es triaxial."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular la tensión equivalente de von Mises y de Tresca a partir del estado tensional y comprobar si un punto plastifica o rompe. La segunda: los ensayos dan un único número, el límite elástico σ_{e} en tracción simple. Y la tercera: pero en una pieza real el estado es triaxial."
+"say": "La primera idea es esta: objetivo: Calcular la tensión equivalente de von Mises y de Tresca a partir del estado tensional y comprobar si un punto plastifica o rompe. La segunda: los ensayos dan un único número, el límite elástico σ_{e} en tracción simple. Y la tercera: pero en una pieza real el estado es triaxial.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular la tensión equivalente de von Mises y de Tresca a partir del estado…",
+"Los ensayos dan un único número, el límite elástico σ_{e} en tracción simple.",
+"Pero en una pieza real el estado es triaxial."
+]
 },
 {
 "t": "end",
@@ -365,16 +419,22 @@ window.REELS = [
 "say": "Vamos con ¿Cuándo falla un material dúctil?. Un ensayo de tracción da el límite elástico σ_{e} para un estado simple (una sola tensión). Pero una pieza real sufre combinaciones de σ y τ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "¿Cuándo falla un material…",
 "items": [
-"Un ensayo de tracción da el límite elástico σ_{e} para un estado simple (una sola tensión).",
+"Un ensayo de tracción da el límite elástico σ_{e} para un estado simple (una…",
 "Pero una pieza real sufre combinaciones de σ y τ.",
-"Los criterios convierten un estado complejo en una tensión equivalente σ_{eq} que se compara…"
+"Los criterios convierten un estado complejo en una tensión equivalente σ_{eq}…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un ensayo de tracción da el límite elástico σ_{e} para un estado simple (una sola tensión). La segunda: pero una pieza real sufre combinaciones de σ y τ. Y la tercera: los criterios convierten un estado complejo en una tensión equivalente σ_{eq} que se compara con σ_{e}: si σ_{eq}≤σ_{e} no plastifica."
+"say": "La primera idea es esta: un ensayo de tracción da el límite elástico σ_{e} para un estado simple (una sola tensión). La segunda: pero una pieza real sufre combinaciones de σ y τ. Y la tercera: los criterios convierten un estado complejo en una tensión equivalente σ_{eq} que se compara con σ_{e}: si σ_{eq}≤σ_{e} no plastifica.",
+"_head": "En pocas ideas",
+"_items": [
+"Un ensayo de tracción da el límite elástico σ_{e} para un estado simple (una sola tensión).",
+"Pero una pieza real sufre combinaciones de σ y τ.",
+"Los criterios convierten un estado complejo en una tensión equivalente σ_{eq} que se compara…"
+]
 },
 {
 "t": "end",
@@ -404,16 +464,22 @@ window.REELS = [
 "say": "Vamos con receta y atajos. Para una viga, el punto crítico suele tener solo σ_{x} y τ, y entonces von Mises se reduce a σ_{eq}=√(σ_{x}^{2}+3τ^{2}). Si necesitas las principales, recuerda que en tensión plana σ_{3}=0 cuenta en Tresca y Mises."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Receta y atajos",
 "items": [
-"Para una viga, el punto crítico suele tener solo σ_{x} y τ, y entonces von Mises se reduce a…",
-"Si necesitas las principales, recuerda que en tensión plana σ_{3}=0 cuenta en Tresca y Mises.",
-"Dos referencias útiles: en cortadura pura plastifica con τ=0,577σ_{e} (Mises) o 0,5σ_{e}…"
+"Para una viga, el punto crítico suele tener solo σ_{x} y τ, y entonces von…",
+"Si necesitas las principales, recuerda que en tensión plana σ_{3}=0 cuenta en…",
+"Dos referencias útiles: en cortadura pura plastifica con τ=0,577σ_{e} (Mises) o…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para una viga, el punto crítico suele tener solo σ_{x} y τ, y entonces von Mises se reduce a σ_{eq}=√(σ_{x}^{2}+3τ^{2}). La segunda: si necesitas las principales, recuerda que en tensión plana σ_{3}=0 cuenta en Tresca y Mises. Y la tercera: dos referencias útiles: en cortadura pura plastifica con τ=0,577σ_{e} (Mises) o 0,5σ_{e} (Tresca), de modo que Tresca es siempre algo más conservador."
+"say": "La primera idea es esta: para una viga, el punto crítico suele tener solo σ_{x} y τ, y entonces von Mises se reduce a σ_{eq}=√(σ_{x}^{2}+3τ^{2}). La segunda: si necesitas las principales, recuerda que en tensión plana σ_{3}=0 cuenta en Tresca y Mises. Y la tercera: dos referencias útiles: en cortadura pura plastifica con τ=0,577σ_{e} (Mises) o 0,5σ_{e} (Tresca), de modo que Tresca es siempre algo más conservador.",
+"_head": "En pocas ideas",
+"_items": [
+"Para una viga, el punto crítico suele tener solo σ_{x} y τ, y entonces von Mises se reduce a…",
+"Si necesitas las principales, recuerda que en tensión plana σ_{3}=0 cuenta en Tresca y Mises.",
+"Dos referencias útiles: en cortadura pura plastifica con τ=0,577σ_{e} (Mises) o 0,5σ_{e}…"
+]
 },
 {
 "t": "end",
@@ -441,6 +507,14 @@ window.REELS = [
 "d": 6,
 "cap": "Falla si σ_{eq}≥σ_{elástico}.",
 "say": "Vamos con criterios de fallo para materiales dúctiles. Falla si σ_{eq}≥σ_{elástico}. El criterio de Von Mises da el límite elástico en cortadura: τ_{y}=σ_{y}/√3≈0,58σ_{y}."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Tresca limita la tensión tangencial máxima y Von Mises la energía de distorsión; ambos dibujan una región dentro de la cual el material no cede.",
+"say": "Mira esta figura del tema. Tresca limita la tensión tangencial máxima y Von Mises la energía de distorsión; ambos dibujan una región dentro de la cual el material no cede."
 },
 {
 "t": "tex",
@@ -501,6 +575,14 @@ window.REELS = [
 "say": "Vamos con círculo de Mohr. Representa las tensiones de todos los planos de un punto. Su centro es (σ_{x}+σ_{y})/2 y su radio √(((σ_{x}-σ_{y})/2)^{2}+τ^{2})."
 },
 {
+"t": "img",
+"src": "reels-img/t2-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los puntos del círculo son las tensiones sobre cada plano posible; sus extremos sobre el eje horizontal son las tensiones principales.",
+"say": "Mira esta figura del tema. Los puntos del círculo son las tensiones sobre cada plano posible; sus extremos sobre el eje horizontal son las tensiones principales."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -538,6 +620,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t2-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -588,16 +678,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado En el punto más solicitado del alma de una viga de acero S275 (f_{y}=275 MPa, γ_{M0}=1,05) coexisten σ_{x}=180 MPa y τ_{xz}=95 MPa. a) Calcular las tensiones principales. b) Comprobar la sección por von Mises y por Tresca. c) ¿Cuál sería la τ máxima admisible si σ_{x} no cambiara? ✓ Ver solución paso a paso a) Estado plano con σ_{z}=0: c=(180+0)/2=90 MPa, R=√(90^{2}+95^{2})=130,86 MPa σ_{1}=90+130,86=220,9 MPa, σ_{2}=90-130,86=-40,9 MPa, σ_{3}=0 b) Von Mises, con la fórmula directa de viga: σ_{eq}=√(σ_{x}^{2}+3τ^{2})=√(180^{2}+3·95^{2})=√(32400+27075)=243,9 MPa Resistencia de cálculo: f_{yd}=275/1,05=261,9 MPa ⇒ 243,9<261,9 ✓ cumple, con un aprovechamiento del 93 %. Tresca : σ_{eq}=σ_{1}-σ_{3}=220,9-(-40,9)=261,8 MPa (ojo: σ_{min} es σ_{2}=-40,9, no el cero)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado En el punto más solicitado del alma de una viga de acero S275 (f_{y}=275 MPa…",
-"Tresca : σ_{eq}=σ_{1}-σ_{3}=220,9-(-40,9)=261,8 MPa (ojo: σ_{min} es σ_{2}=-40,9, no el cero).",
-"261,8≈261,9 ⇒ justo en el límite : Tresca es más conservador y daría la sección al límite…"
+"Enunciado En el punto más solicitado del alma de una viga de acero S275…",
+"Tresca : σ_{eq}=σ_{1}-σ_{3}=220,9-(-40,9)=261,8 MPa (ojo: σ_{min} es…",
+"261,8≈261,9 ⇒ justo en el límite : Tresca es más conservador y daría la sección…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado En el punto más solicitado del alma de una viga de acero S275 (f_{y}=275 MPa, γ_{M0}=1,05) coexisten σ_{x}=180 MPa y τ_{xz}=95 MPa. a) Calcular las tensiones principales. b) Comprobar la sección por von Mises y por Tresca. c) ¿Cuál sería la τ máxima admisible si σ_{x} no cambiara? ✓ Ver solución paso a paso a) Estado plano con σ_{z}=0: c=(180+0)/2=90 MPa, R=√(90^{2}+95^{2})=130,86 MPa σ_{1}=90+130,86=220,9 MPa, σ_{2}=90-130,86=-40,9 MPa, σ_{3}=0 b) Von Mises, con la fórmula directa de viga: σ_{eq}=√(σ_{x}^{2}+3τ^{2})=√(180^{2}+3·95^{2})=√(32400+27075)=243,9 MPa Resistencia de cálculo: f_{yd}=275/1,05=261,9 MPa ⇒ 243,9<261,9 ✓ cumple, con un aprovechamiento del 93 %. La segunda: tresca : σ_{eq}=σ_{1}-σ_{3}=220,9-(-40,9)=261,8 MPa (ojo: σ_{min} es σ_{2}=-40,9, no el cero). Y la tercera: 261,8≈261,9 ⇒ justo en el límite : Tresca es más conservador y daría la sección al límite, mientras que von Mises deja un 7 % de margen. c) Con von Mises, √(180^{2}+3τ^{2})=261,9 ⇒ 3τ^{2}=68591-32400=36191 ⇒ τ=109,8 MPa."
+"say": "La primera idea es esta: enunciado En el punto más solicitado del alma de una viga de acero S275 (f_{y}=275 MPa, γ_{M0}=1,05) coexisten σ_{x}=180 MPa y τ_{xz}=95 MPa. a) Calcular las tensiones principales. b) Comprobar la sección por von Mises y por Tresca. c) ¿Cuál sería la τ máxima admisible si σ_{x} no cambiara? ✓ Ver solución paso a paso a) Estado plano con σ_{z}=0: c=(180+0)/2=90 MPa, R=√(90^{2}+95^{2})=130,86 MPa σ_{1}=90+130,86=220,9 MPa, σ_{2}=90-130,86=-40,9 MPa, σ_{3}=0 b) Von Mises, con la fórmula directa de viga: σ_{eq}=√(σ_{x}^{2}+3τ^{2})=√(180^{2}+3·95^{2})=√(32400+27075)=243,9 MPa Resistencia de cálculo: f_{yd}=275/1,05=261,9 MPa ⇒ 243,9<261,9 ✓ cumple, con un aprovechamiento del 93 %. La segunda: tresca : σ_{eq}=σ_{1}-σ_{3}=220,9-(-40,9)=261,8 MPa (ojo: σ_{min} es σ_{2}=-40,9, no el cero). Y la tercera: 261,8≈261,9 ⇒ justo en el límite : Tresca es más conservador y daría la sección al límite, mientras que von Mises deja un 7 % de margen. c) Con von Mises, √(180^{2}+3τ^{2})=261,9 ⇒ 3τ^{2}=68591-32400=36191 ⇒ τ=109,8 MPa.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado En el punto más solicitado del alma de una viga de acero S275 (f_{y}=275 MPa…",
+"Tresca : σ_{eq}=σ_{1}-σ_{3}=220,9-(-40,9)=261,8 MPa (ojo: σ_{min} es σ_{2}=-40,9, no el cero).",
+"261,8≈261,9 ⇒ justo en el límite : Tresca es más conservador y daría la sección al límite…"
+]
 },
 {
 "t": "end",
@@ -667,16 +763,30 @@ window.REELS = [
 "say": "Vamos con cuánto «aguanta» la forma de una sección. Dos barras del mismo material y área pueden resistir muy distinto a flexión: importa cómo se reparte el material. Esa característica es el momento de inercia I=∫ y^{2}dA: cuanto más lejos del eje neutro está el material, más inercia (por eso las vigas en I tienen alas anchas y alma fina)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Con la misma cantidad de material, la viga de canto alto resiste mucho mejor la flexión: la inercia crece con el cubo de la altura.",
+"say": "Mira esta figura del tema. Con la misma cantidad de material, la viga de canto alto resiste mucho mejor la flexión: la inercia crece con el cubo de la altura."
+},
+{
+"t": "mapa",
+"head": "Cuánto «aguanta» la forma de…",
 "items": [
-"Dos barras del mismo material y área pueden resistir muy distinto a flexión: importa cómo se…",
-"Esa característica es el momento de inercia I=∫ y^{2}dA: cuanto más lejos del eje neutro está…",
-"La posición del centro de gravedad (CDG) se calcula con y_{G}=Σ A_{i}y_{i}/Σ A_{i}, y la…"
+"Dos barras del mismo material y área pueden resistir muy distinto a flexión…",
+"Esa característica es el momento de inercia I=∫ y^{2}dA: cuanto más lejos del…",
+"La posición del centro de gravedad (CDG) se calcula con y_{G}=Σ A_{i}y_{i}/Σ…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dos barras del mismo material y área pueden resistir muy distinto a flexión: importa cómo se reparte el material. La segunda: esa característica es el momento de inercia I=∫ y^{2}dA: cuanto más lejos del eje neutro está el material, más inercia (por eso las vigas en I tienen alas anchas y alma fina). Y la tercera: la posición del centro de gravedad (CDG) se calcula con y_{G}=Σ A_{i}y_{i}/Σ A_{i}, y la inercia respecto a ese eje se obtiene sumando las de las partes con el teorema de Steiner : I=Σ(I_{i}^{G}+A_{i}d_{i}^{2}), donde d_{i} es la distancia de cada parte al CDG total."
+"say": "La primera idea es esta: dos barras del mismo material y área pueden resistir muy distinto a flexión: importa cómo se reparte el material. La segunda: esa característica es el momento de inercia I=∫ y^{2}dA: cuanto más lejos del eje neutro está el material, más inercia (por eso las vigas en I tienen alas anchas y alma fina). Y la tercera: la posición del centro de gravedad (CDG) se calcula con y_{G}=Σ A_{i}y_{i}/Σ A_{i}, y la inercia respecto a ese eje se obtiene sumando las de las partes con el teorema de Steiner : I=Σ(I_{i}^{G}+A_{i}d_{i}^{2}), donde d_{i} es la distancia de cada parte al CDG total.",
+"_head": "En pocas ideas",
+"_items": [
+"Dos barras del mismo material y área pueden resistir muy distinto a flexión: importa cómo se…",
+"Esa característica es el momento de inercia I=∫ y^{2}dA: cuanto más lejos del eje neutro está…",
+"La posición del centro de gravedad (CDG) se calcula con y_{G}=Σ A_{i}y_{i}/Σ A_{i}, y la…"
+]
 },
 {
 "t": "end",
@@ -706,16 +816,22 @@ window.REELS = [
 "say": "Vamos con método: la tabla de secciones compuestas. Divide la sección en rectángulos, círculos o triángulos; los huecos son áreas negativas. Tabla: A_{i}, y_{i} (desde una referencia), A_{i}y_{i}; suma y obtén y_{G}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Método: la tabla de secciones…",
 "items": [
-"Divide la sección en rectángulos, círculos o triángulos; los huecos son áreas negativas.",
+"Divide la sección en rectángulos, círculos o triángulos; los huecos son áreas…",
 "Tabla: A_{i}, y_{i} (desde una referencia), A_{i}y_{i}; suma y obtén y_{G}.",
 "Segunda tabla: I_{i}^{G}, d_{i}=y_{i}-y_{G}, A_{i}d_{i}^{2}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: divide la sección en rectángulos, círculos o triángulos; los huecos son áreas negativas. La segunda: tabla: A_{i}, y_{i} (desde una referencia), A_{i}y_{i}; suma y obtén y_{G}. Y la tercera: segunda tabla: I_{i}^{G}, d_{i}=y_{i}-y_{G}, A_{i}d_{i}^{2}."
+"say": "La primera idea es esta: divide la sección en rectángulos, círculos o triángulos; los huecos son áreas negativas. La segunda: tabla: A_{i}, y_{i} (desde una referencia), A_{i}y_{i}; suma y obtén y_{G}. Y la tercera: segunda tabla: I_{i}^{G}, d_{i}=y_{i}-y_{G}, A_{i}d_{i}^{2}.",
+"_head": "En pocas ideas",
+"_items": [
+"Divide la sección en rectángulos, círculos o triángulos; los huecos son áreas negativas.",
+"Tabla: A_{i}, y_{i} (desde una referencia), A_{i}y_{i}; suma y obtén y_{G}.",
+"Segunda tabla: I_{i}^{G}, d_{i}=y_{i}-y_{G}, A_{i}d_{i}^{2}."
+]
 },
 {
 "t": "end",
@@ -805,6 +921,14 @@ window.REELS = [
 "say": "Vamos con inercias de figuras básicas."
 },
 {
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -861,6 +985,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se divide la figura en rectángulos sencillos, se halla G por promedio ponderado de áreas y la inercia por Steiner.",
+"say": "Mira esta figura del tema. Se divide la figura en rectángulos sencillos, se halla G por promedio ponderado de áreas y la inercia por Steiner."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -909,16 +1041,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Una sección en T está formada por un ala horizontal de 200 × 20 mm (arriba) y un alma vertical de 20 × 180 mm (debajo del ala). Calcular el área, la posición del centro de gravedad, el momento de inercia respecto al eje horizontal que pasa por él y los dos módulos resistentes. ✓ Ver solución paso a paso Tomamos el origen en la cara inferior del alma y el eje y hacia arriba."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Una sección en T está formada por un ala horizontal de 200 × 20 mm (arriba) y un…",
-"Calcular el área, la posición del centro de gravedad, el momento de inercia respecto al eje…",
-"Trozo A_{i} (mm²) y_{i} (mm) A_{i}y_{i} (mm³) Alma 20×180 3 600 90 324 000 Ala 200×20 4 000…"
+"Enunciado Una sección en T está formada por un ala horizontal de 200 × 20 mm…",
+"Calcular el área, la posición del centro de gravedad, el momento de inercia…",
+"Trozo A_{i} (mm²) y_{i} (mm) A_{i}y_{i} (mm³) Alma 20×180 3 600 90 324 000 Ala…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Una sección en T está formada por un ala horizontal de 200 × 20 mm (arriba) y un alma vertical de 20 × 180 mm (debajo del ala). La segunda: calcular el área, la posición del centro de gravedad, el momento de inercia respecto al eje horizontal que pasa por él y los dos módulos resistentes. ✓ Ver solución paso a paso Tomamos el origen en la cara inferior del alma y el eje y hacia arriba. Y la tercera: trozo A_{i} (mm²) y_{i} (mm) A_{i}y_{i} (mm³) Alma 20×180 3 600 90 324 000 Ala 200×20 4 000 190 760 000 Σ 7 600 1 084 000 y_{G}=1084000/7600=142,6 mm desde la base."
+"say": "La primera idea es esta: enunciado Una sección en T está formada por un ala horizontal de 200 × 20 mm (arriba) y un alma vertical de 20 × 180 mm (debajo del ala). La segunda: calcular el área, la posición del centro de gravedad, el momento de inercia respecto al eje horizontal que pasa por él y los dos módulos resistentes. ✓ Ver solución paso a paso Tomamos el origen en la cara inferior del alma y el eje y hacia arriba. Y la tercera: trozo A_{i} (mm²) y_{i} (mm) A_{i}y_{i} (mm³) Alma 20×180 3 600 90 324 000 Ala 200×20 4 000 190 760 000 Σ 7 600 1 084 000 y_{G}=1084000/7600=142,6 mm desde la base.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Una sección en T está formada por un ala horizontal de 200 × 20 mm (arriba) y un…",
+"Calcular el área, la posición del centro de gravedad, el momento de inercia respecto al eje…",
+"Trozo A_{i} (mm²) y_{i} (mm) A_{i}y_{i} (mm³) Alma 20×180 3 600 90 324 000 Ala 200×20 4 000…"
+]
 },
 {
 "t": "end",
@@ -948,16 +1086,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de el modelo de barras: leyes y diagramas de esfuerzos. Objetivo: Calcular reacciones en estructuras isostáticas y obtener las leyes y los diagramas de esfuerzos axil, cortante y flector, incluidas estructuras con articulaciones intermedias. El modelo de barras sustituye el sólido por su directriz y reduce el estado interno a tres esfuerzos en cada sección (en el plano): axil N, cortante V y flector M."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: reacciones, cortante, flector y valor máximo.",
+"say": "Mira esta figura del tema. Sube el paso: reacciones, cortante, flector y valor máximo."
+},
+{
+"t": "mapa",
+"head": "El modelo de barras: leyes y…",
 "items": [
-"Objetivo: Calcular reacciones en estructuras isostáticas y obtener las leyes y los diagramas…",
-"El modelo de barras sustituye el sólido por su directriz y reduce el estado interno a tres…",
-"Es el problema estrella del primer parcial: suele valer entre el 50 % y el 75 % del examen."
+"Objetivo: Calcular reacciones en estructuras isostáticas y obtener las leyes y…",
+"El modelo de barras sustituye el sólido por su directriz y reduce el estado…",
+"Es el problema estrella del primer parcial: suele valer entre el 50 % y el 75 %…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular reacciones en estructuras isostáticas y obtener las leyes y los diagramas de esfuerzos axil, cortante y flector, incluidas estructuras con articulaciones intermedias. La segunda: el modelo de barras sustituye el sólido por su directriz y reduce el estado interno a tres esfuerzos en cada sección (en el plano): axil N, cortante V y flector M. Y la tercera: es el problema estrella del primer parcial: suele valer entre el 50 % y el 75 % del examen."
+"say": "La primera idea es esta: objetivo: Calcular reacciones en estructuras isostáticas y obtener las leyes y los diagramas de esfuerzos axil, cortante y flector, incluidas estructuras con articulaciones intermedias. La segunda: el modelo de barras sustituye el sólido por su directriz y reduce el estado interno a tres esfuerzos en cada sección (en el plano): axil N, cortante V y flector M. Y la tercera: es el problema estrella del primer parcial: suele valer entre el 50 % y el 75 % del examen.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular reacciones en estructuras isostáticas y obtener las leyes y los diagramas…",
+"El modelo de barras sustituye el sólido por su directriz y reduce el estado interno a tres…",
+"Es el problema estrella del primer parcial: suele valer entre el 50 % y el 75 % del examen."
+]
 },
 {
 "t": "end",
@@ -987,16 +1139,30 @@ window.REELS = [
 "say": "Vamos con esfuerzos: lo que «siente» cada sección. Si cortas una viga con un plano imaginario, las dos mitades se mantienen unidas por esfuerzos : axil N (tira o comprime), cortante V (desliza una cara sobre otra) y flector M (la curva). Los diagramas N(x), V(x), M(x) dicen qué sufre cada sección."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve las cargas: el cortante salta en cada carga puntual y el momento máximo aparece donde el cortante cruza cero.",
+"say": "Mira esta figura del tema. Mueve las cargas: el cortante salta en cada carga puntual y el momento máximo aparece donde el cortante cruza cero."
+},
+{
+"t": "mapa",
+"head": "Esfuerzos: lo que «siente» cada…",
 "items": [
-"Si cortas una viga con un plano imaginario, las dos mitades se mantienen unidas por esfuerzos…",
+"Si cortas una viga con un plano imaginario, las dos mitades se mantienen unidas…",
 "Los diagramas N(x), V(x), M(x) dicen qué sufre cada sección.",
-"Se calculan en tres pasos: (1) reacciones por equilibrio global; (2) cortar en cada tramo…"
+"Se calculan en tres pasos: (1) reacciones por equilibrio global; (2) cortar en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si cortas una viga con un plano imaginario, las dos mitades se mantienen unidas por esfuerzos : axil N (tira o comprime), cortante V (desliza una cara sobre otra) y flector M (la curva). La segunda: los diagramas N(x), V(x), M(x) dicen qué sufre cada sección. Y la tercera: se calculan en tres pasos: (1) reacciones por equilibrio global; (2) cortar en cada tramo (entre cargas puntuales, apoyos y cambios de carga distribuida); (3) equilibrar la parte izquierda para obtener V(x) y M(x)."
+"say": "La primera idea es esta: si cortas una viga con un plano imaginario, las dos mitades se mantienen unidas por esfuerzos : axil N (tira o comprime), cortante V (desliza una cara sobre otra) y flector M (la curva). La segunda: los diagramas N(x), V(x), M(x) dicen qué sufre cada sección. Y la tercera: se calculan en tres pasos: (1) reacciones por equilibrio global; (2) cortar en cada tramo (entre cargas puntuales, apoyos y cambios de carga distribuida); (3) equilibrar la parte izquierda para obtener V(x) y M(x).",
+"_head": "En pocas ideas",
+"_items": [
+"Si cortas una viga con un plano imaginario, las dos mitades se mantienen unidas por esfuerzos…",
+"Los diagramas N(x), V(x), M(x) dicen qué sufre cada sección.",
+"Se calculan en tres pasos: (1) reacciones por equilibrio global; (2) cortar en cada tramo…"
+]
 },
 {
 "t": "end",
@@ -1026,16 +1192,30 @@ window.REELS = [
 "say": "Vamos con relaciones que ahorran cuentas. Entre la carga q, el cortante y el momento hay relaciones diferenciales: dV/dx=-q, dM/dx=V. En palabras: el cortante cae lo que suma la carga; el momento sube o baja según el signo del cortante y es máximo donde V=0."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El cortante cambia de signo bajo la carga y el momento alcanza ahí su máximo; ambas gráficas se leen como la «historia» de los esfuerzos internos.",
+"say": "Mira esta figura del tema. El cortante cambia de signo bajo la carga y el momento alcanza ahí su máximo; ambas gráficas se leen como la «historia» de los esfuerzos internos."
+},
+{
+"t": "mapa",
+"head": "Relaciones que ahorran cuentas",
 "items": [
-"Entre la carga q, el cortante y el momento hay relaciones diferenciales: dV/dx=-q, dM/dx=V.",
-"En palabras: el cortante cae lo que suma la carga ; el momento sube o baja según el signo del…",
-"Con carga uniforme, V es una recta y M una parábola; con carga puntual, V da un salto igual a…"
+"Entre la carga q, el cortante y el momento hay relaciones diferenciales…",
+"En palabras: el cortante cae lo que suma la carga ; el momento sube o baja…",
+"Con carga uniforme, V es una recta y M una parábola; con carga puntual, V da un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: entre la carga q, el cortante y el momento hay relaciones diferenciales: dV/dx=-q, dM/dx=V. La segunda: en palabras: el cortante cae lo que suma la carga; el momento sube o baja según el signo del cortante y es máximo donde V=0. Y la tercera: con carga uniforme, V es una recta y M una parábola; con carga puntual, V da un salto igual a la carga y M tiene un quiebro."
+"say": "La primera idea es esta: entre la carga q, el cortante y el momento hay relaciones diferenciales: dV/dx=-q, dM/dx=V. La segunda: en palabras: el cortante cae lo que suma la carga; el momento sube o baja según el signo del cortante y es máximo donde V=0. Y la tercera: con carga uniforme, V es una recta y M una parábola; con carga puntual, V da un salto igual a la carga y M tiene un quiebro.",
+"_head": "En pocas ideas",
+"_items": [
+"Entre la carga q, el cortante y el momento hay relaciones diferenciales: dV/dx=-q, dM/dx=V.",
+"En palabras: el cortante cae lo que suma la carga ; el momento sube o baja según el signo del…",
+"Con carga uniforme, V es una recta y M una parábola; con carga puntual, V da un salto igual a…"
+]
 },
 {
 "t": "end",
@@ -1063,6 +1243,14 @@ window.REELS = [
 "d": 6,
 "cap": "En una barra, el esfuerzo axil es el que tira o empuja en la dirección del eje; el cortante es perpendicular a él; el…",
 "say": "Vamos con convenio de signos. En una barra, el esfuerzo axil es el que tira o empuja en la dirección del eje; el cortante es perpendicular a él; el momento flector dobla la barra; el momento torsor la retuerce."
+},
+{
+"t": "img",
+"src": "reels-img/t4-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "tex",
@@ -1123,15 +1311,20 @@ window.REELS = [
 "say": "Vamos con pórticos y vigas. En un pórtico plano, cada barra tiene axil, cortante y momento. Los diagramas se trazan barra a barra, con el momento dibujado en el lado de la fibra traccionada."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Pórticos y vigas",
 "items": [
 "En un pórtico plano, cada barra tiene axil, cortante y momento.",
-"Los diagramas se trazan barra a barra, con el momento dibujado en el lado de la fibra…"
+"Los diagramas se trazan barra a barra, con el momento dibujado en el lado de la…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un pórtico plano, cada barra tiene axil, cortante y momento. La segunda: los diagramas se trazan barra a barra, con el momento dibujado en el lado de la fibra traccionada."
+"say": "La primera idea es esta: en un pórtico plano, cada barra tiene axil, cortante y momento. La segunda: los diagramas se trazan barra a barra, con el momento dibujado en el lado de la fibra traccionada.",
+"_head": "En pocas ideas",
+"_items": [
+"En un pórtico plano, cada barra tiene axil, cortante y momento.",
+"Los diagramas se trazan barra a barra, con el momento dibujado en el lado de la fibra…"
+]
 },
 {
 "t": "end",
@@ -1158,6 +1351,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se resuelve."
+},
+{
+"t": "img",
+"src": "reels-img/t4-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Al cortar la barra por una sección, la parte eliminada se sustituye por las fuerzas y momentos internos que mantienen el equilibrio.",
+"say": "Mira esta figura del tema. Al cortar la barra por una sección, la parte eliminada se sustituye por las fuerzas y momentos internos que mantienen el equilibrio."
 },
 {
 "t": "steps",
@@ -1208,16 +1409,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Formato del problema largo de examen) Viga ABC de 6 m: apoyo fijo en A (x = 0), apoyo móvil en B (x = 4 m) y voladizo hasta C (x = 6 m). Soporta una carga uniforme q = 10 kN/m en todo el tramo AB y una carga puntual P = 20 kN en el extremo C."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Formato del problema largo de examen) Viga ABC de 6 m: apoyo fijo en A (x = 0)…",
-"Soporta una carga uniforme q = 10 kN/m en todo el tramo AB y una carga puntual P = 20 kN en el…",
-"Determinar reacciones, leyes de esfuerzos y diagramas. ✓ Ver solución paso a paso 1."
+"Enunciado (Formato del problema largo de examen) Viga ABC de 6 m: apoyo fijo en…",
+"Soporta una carga uniforme q = 10 kN/m en todo el tramo AB y una carga puntual…",
+"Determinar reacciones, leyes de esfuerzos y diagramas. ✓ Ver solución paso a…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Formato del problema largo de examen) Viga ABC de 6 m: apoyo fijo en A (x = 0), apoyo móvil en B (x = 4 m) y voladizo hasta C (x = 6 m). La segunda: soporta una carga uniforme q = 10 kN/m en todo el tramo AB y una carga puntual P = 20 kN en el extremo C. Y la tercera: determinar reacciones, leyes de esfuerzos y diagramas. ✓ Ver solución paso a paso 1."
+"say": "La primera idea es esta: enunciado (Formato del problema largo de examen) Viga ABC de 6 m: apoyo fijo en A (x = 0), apoyo móvil en B (x = 4 m) y voladizo hasta C (x = 6 m). La segunda: soporta una carga uniforme q = 10 kN/m en todo el tramo AB y una carga puntual P = 20 kN en el extremo C. Y la tercera: determinar reacciones, leyes de esfuerzos y diagramas. ✓ Ver solución paso a paso 1.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Formato del problema largo de examen) Viga ABC de 6 m: apoyo fijo en A (x = 0)…",
+"Soporta una carga uniforme q = 10 kN/m en todo el tramo AB y una carga puntual P = 20 kN en el…",
+"Determinar reacciones, leyes de esfuerzos y diagramas. ✓ Ver solución paso a paso 1."
+]
 },
 {
 "t": "end",
@@ -1245,6 +1452,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Calcular tensiones, alargamientos y desplazamientos en barras sometidas a axil, resolver problemas hiperestáticos y tratar los efectos…",
 "say": "En un minuto, lo esencial de el esfuerzo axil. Objetivo: Calcular tensiones, alargamientos y desplazamientos en barras sometidas a axil, resolver problemas hiperestáticos y tratar los efectos térmicos. y el alargamiento de un tramo de propiedades constantes es Δ L=NL/EA."
+},
+{
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: se obtiene el axil en cada tramo, después las tensiones σ = N/A, los alargamientos δ = N·L/(E·A) y, por último, el total.",
+"say": "Mira esta figura del tema. Sube el paso: se obtiene el axil en cada tramo, después las tensiones σ = N/A, los alargamientos δ = N·L/(E·A) y, por último, el total."
 },
 {
 "t": "steps",
@@ -1286,16 +1501,30 @@ window.REELS = [
 "say": "Vamos con axil: tensión uniforme y alargamiento. Una barra con fuerza axial N tiene tensión uniforme σ=N/A, y por Hooke ε=σ/E, de modo que se alarga Δ L=NL/EA. Con varios tramos, se suman: Δ L=Σ N_{i}L_{i}/(E_{i}A_{i}) (cada tramo con su axil, longitud y sección)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La tensión es el axil entre el área y el alargamiento depende de la rigidez axil E·A y de la longitud.",
+"say": "Mira esta figura del tema. La tensión es el axil entre el área y el alargamiento depende de la rigidez axil E·A y de la longitud."
+},
+{
+"t": "mapa",
+"head": "Axil: tensión uniforme y…",
 "items": [
-"Una barra con fuerza axial N tiene tensión uniforme σ=N/A, y por Hooke ε=σ/E, de modo que se…",
-"Con varios tramos, se suman: Δ L=Σ N_{i}L_{i}/(E_{i}A_{i}) (cada tramo con su axil, longitud y…",
+"Una barra con fuerza axial N tiene tensión uniforme σ=N/A, y por Hooke ε=σ/E…",
+"Con varios tramos, se suman: Δ L=Σ N_{i}L_{i}/(E_{i}A_{i}) (cada tramo con su…",
 "Un aumento de temperatura añade α LΔ T."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una barra con fuerza axial N tiene tensión uniforme σ=N/A, y por Hooke ε=σ/E, de modo que se alarga Δ L=NL/EA. La segunda: con varios tramos, se suman: Δ L=Σ N_{i}L_{i}/(E_{i}A_{i}) (cada tramo con su axil, longitud y sección). Y la tercera: un aumento de temperatura añade α LΔ T."
+"say": "La primera idea es esta: una barra con fuerza axial N tiene tensión uniforme σ=N/A, y por Hooke ε=σ/E, de modo que se alarga Δ L=NL/EA. La segunda: con varios tramos, se suman: Δ L=Σ N_{i}L_{i}/(E_{i}A_{i}) (cada tramo con su axil, longitud y sección). Y la tercera: un aumento de temperatura añade α LΔ T.",
+"_head": "En pocas ideas",
+"_items": [
+"Una barra con fuerza axial N tiene tensión uniforme σ=N/A, y por Hooke ε=σ/E, de modo que se…",
+"Con varios tramos, se suman: Δ L=Σ N_{i}L_{i}/(E_{i}A_{i}) (cada tramo con su axil, longitud y…",
+"Un aumento de temperatura añade α LΔ T."
+]
 },
 {
 "t": "end",
@@ -1325,16 +1554,30 @@ window.REELS = [
 "say": "Vamos con hiperestáticos: cuando el equilibrio no basta. Si hay más reacciones que ecuaciones de equilibrio, el problema es hiperestático. Truco: elimina una reacción (la que quieras), calcula el desplazamiento resultante y obliga a que se cumpla la condición geométrica real (p. ej. desplazamiento nulo en el empotramiento)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En un problema hiperestático el equilibrio no basta; se impone que los alargamientos sean compatibles con las ligaduras.",
+"say": "Mira esta figura del tema. En un problema hiperestático el equilibrio no basta; se impone que los alargamientos sean compatibles con las ligaduras."
+},
+{
+"t": "mapa",
+"head": "Hiperestáticos: cuando el…",
 "items": [
-"Si hay más reacciones que ecuaciones de equilibrio, el problema es hiperestático .",
-"Truco: elimina una reacción (la que quieras), calcula el desplazamiento resultante y obliga a…",
-"Ejemplo típico: barra empotrada en los dos extremos con una carga intermedia, o impedida de…"
+"Si hay más reacciones que ecuaciones de equilibrio, el problema es…",
+"Truco: elimina una reacción (la que quieras), calcula el desplazamiento…",
+"Ejemplo típico: barra empotrada en los dos extremos con una carga intermedia, o…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si hay más reacciones que ecuaciones de equilibrio, el problema es hiperestático. La segunda: truco: elimina una reacción (la que quieras), calcula el desplazamiento resultante y obliga a que se cumpla la condición geométrica real (p. ej. desplazamiento nulo en el empotramiento). Y la tercera: ejemplo típico: barra empotrada en los dos extremos con una carga intermedia, o impedida de dilatar."
+"say": "La primera idea es esta: si hay más reacciones que ecuaciones de equilibrio, el problema es hiperestático. La segunda: truco: elimina una reacción (la que quieras), calcula el desplazamiento resultante y obliga a que se cumpla la condición geométrica real (p. ej. desplazamiento nulo en el empotramiento). Y la tercera: ejemplo típico: barra empotrada en los dos extremos con una carga intermedia, o impedida de dilatar.",
+"_head": "En pocas ideas",
+"_items": [
+"Si hay más reacciones que ecuaciones de equilibrio, el problema es hiperestático .",
+"Truco: elimina una reacción (la que quieras), calcula el desplazamiento resultante y obliga a…",
+"Ejemplo típico: barra empotrada en los dos extremos con una carga intermedia, o impedida de…"
+]
 },
 {
 "t": "end",
@@ -1362,6 +1605,14 @@ window.REELS = [
 "d": 6,
 "cap": "Cuando un axil N actúa en una barra de área A, la tensión es uniforme (si no hay concentración) y la deformación se…",
 "say": "Vamos con tracción y compresión. Cuando un axil N actúa en una barra de área A, la tensión es uniforme (si no hay concentración) y la deformación se obtiene de la ley de Hooke."
+},
+{
+"t": "img",
+"src": "reels-img/t5-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "tex",
@@ -1409,6 +1660,14 @@ window.REELS = [
 "d": 6,
 "cap": "Cuando hay más incógnitas de reacción que ecuaciones de equilibrio, hay que añadir ecuaciones de compatibilidad de las…",
 "say": "Vamos con sistemas hiperestáticos. Cuando hay más incógnitas de reacción que ecuaciones de equilibrio, hay que añadir ecuaciones de compatibilidad de las deformaciones."
+},
+{
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia la posición de la carga: las reacciones se reparten en proporción inversa a la distancia a cada apoyo.",
+"say": "Mira esta figura del tema. Cambia la posición de la carga: las reacciones se reparten en proporción inversa a la distancia a cada apoyo."
 },
 {
 "t": "tex",
@@ -1559,16 +1818,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Convocatoria de junio de 2021, problema 1) Una barra de sección rectangular 100 × 50 mm y longitud l=2 m, sometida a tracción F=50 kN, experimenta un alargamiento Δ l=1 mm y una contracción lateral Δ b=-0,007 mm (medida en el lado de 50 mm). Comprobación de coherencia : con E = 20 GPa y ν = 0,28 se trata de un material bastante flexible (del orden del hormigón o un composite), no de acero; los datos del enunciado mandan."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Convocatoria de junio de 2021, problema 1) Una barra de sección rectangular 100 ×…",
-"Calcular: a) el módulo de elasticidad E; b) el coeficiente de Poisson; c) la variación del…",
-"Comprobación de coherencia : con E = 20 GPa y ν = 0,28 se trata de un material bastante…"
+"Enunciado (Convocatoria de junio de 2021, problema 1) Una barra de sección…",
+"Calcular: a) el módulo de elasticidad E; b) el coeficiente de Poisson; c) la…",
+"Comprobación de coherencia : con E = 20 GPa y ν = 0,28 se trata de un material…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Convocatoria de junio de 2021, problema 1) Una barra de sección rectangular 100 × 50 mm y longitud l=2 m, sometida a tracción F=50 kN, experimenta un alargamiento Δ l=1 mm y una contracción lateral Δ b=-0,007 mm (medida en el lado de 50 mm). La segunda: calcular: a) el módulo de elasticidad E; b) el coeficiente de Poisson; c) la variación del lado a = 100 mm. ✓ Ver solución paso a paso a) Tensión y deformación longitudinal: σ=F/A=50000/(0,100·0,050)=50000/(5·10^{-3})=10^{7} Pa=10 MPa ε=(Δ l)/l=1/2000=5·10^{-4} E=σ/ε=(10·10^{6})/(5·10^{-4})=20 GPa b) Deformación transversal medida en el lado b = 50 mm: ε_{lat}=(Δ b)/b=(-0,007)/50=-1,4·10^{-4} ν=-(ε_{lat})/ε=(1,4·10^{-4})/(5·10^{-4})=0,28 c) La deformación transversal es la misma en las dos direcciones del plano de la sección: Δ a=ε_{lat}· a=-1,4·10^{-4}·100=-0,014 mm La sección se estrecha en ambas direcciones; el área disminuye aproximadamente un 2νε=2,8·10^{-4}, es decir, un 0,028 %. Y la tercera: comprobación de coherencia : con E = 20 GPa y ν = 0,28 se trata de un material bastante flexible (del orden del hormigón o un composite), no de acero; los datos del enunciado mandan."
+"say": "La primera idea es esta: enunciado (Convocatoria de junio de 2021, problema 1) Una barra de sección rectangular 100 × 50 mm y longitud l=2 m, sometida a tracción F=50 kN, experimenta un alargamiento Δ l=1 mm y una contracción lateral Δ b=-0,007 mm (medida en el lado de 50 mm). La segunda: calcular: a) el módulo de elasticidad E; b) el coeficiente de Poisson; c) la variación del lado a = 100 mm. ✓ Ver solución paso a paso a) Tensión y deformación longitudinal: σ=F/A=50000/(0,100·0,050)=50000/(5·10^{-3})=10^{7} Pa=10 MPa ε=(Δ l)/l=1/2000=5·10^{-4} E=σ/ε=(10·10^{6})/(5·10^{-4})=20 GPa b) Deformación transversal medida en el lado b = 50 mm: ε_{lat}=(Δ b)/b=(-0,007)/50=-1,4·10^{-4} ν=-(ε_{lat})/ε=(1,4·10^{-4})/(5·10^{-4})=0,28 c) La deformación transversal es la misma en las dos direcciones del plano de la sección: Δ a=ε_{lat}· a=-1,4·10^{-4}·100=-0,014 mm La sección se estrecha en ambas direcciones; el área disminuye aproximadamente un 2νε=2,8·10^{-4}, es decir, un 0,028 %. Y la tercera: comprobación de coherencia : con E = 20 GPa y ν = 0,28 se trata de un material bastante flexible (del orden del hormigón o un composite), no de acero; los datos del enunciado mandan.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Convocatoria de junio de 2021, problema 1) Una barra de sección rectangular 100 ×…",
+"Calcular: a) el módulo de elasticidad E; b) el coeficiente de Poisson; c) la variación del…",
+"Comprobación de coherencia : con E = 20 GPa y ν = 0,28 se trata de un material bastante…"
+]
 },
 {
 "t": "end",
@@ -1598,16 +1863,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de flexión pura y flexión desviada. Objetivo: Calcular la distribución de tensiones normales producida por momentos flectores, localizar el eje neutro y resolver la flexión desviada con productos de inercia no nulos. En flexión pura (sólo momento flector, sin axil ni cortante), la hipótesis de Navier da una distribución lineal de tensiones normales: nula en el eje neutro y máxima en las fibras extremas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Flexión pura y flexión desviada",
 "items": [
-"Objetivo: Calcular la distribución de tensiones normales producida por momentos flectores…",
-"En flexión pura (sólo momento flector, sin axil ni cortante), la hipótesis de Navier da una…",
+"Objetivo: Calcular la distribución de tensiones normales producida por momentos…",
+"En flexión pura (sólo momento flector, sin axil ni cortante), la hipótesis de…",
 "σ_{x}=(M_{z})/(I_{z})y"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular la distribución de tensiones normales producida por momentos flectores, localizar el eje neutro y resolver la flexión desviada con productos de inercia no nulos. La segunda: en flexión pura (sólo momento flector, sin axil ni cortante), la hipótesis de Navier da una distribución lineal de tensiones normales: nula en el eje neutro y máxima en las fibras extremas. Y la tercera: σ_{x}=(M_{z})/(I_{z})y."
+"say": "La primera idea es esta: objetivo: Calcular la distribución de tensiones normales producida por momentos flectores, localizar el eje neutro y resolver la flexión desviada con productos de inercia no nulos. La segunda: en flexión pura (sólo momento flector, sin axil ni cortante), la hipótesis de Navier da una distribución lineal de tensiones normales: nula en el eje neutro y máxima en las fibras extremas. Y la tercera: σ_{x}=(M_{z})/(I_{z})y.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular la distribución de tensiones normales producida por momentos flectores…",
+"En flexión pura (sólo momento flector, sin axil ni cortante), la hipótesis de Navier da una…",
+"σ_{x}=(M_{z})/(I_{z})y"
+]
 },
 {
 "t": "end",
@@ -1637,16 +1908,30 @@ window.REELS = [
 "say": "Vamos con flexión: arriba comprime, abajo tira. Al flectar una viga, las fibras de un lado se alargan (tracción) y las del otro se acortan (compresión); en medio hay una línea sin tensión: el eje neutro, que pasa por el CDG en flexión simple. La tensión crece linealmente con la distancia al eje neutro: σ_{x}=(M_{z})/(I_{z})y, máxima en la fibra más alejada: σ_{max}=M/W."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En flexión pura la tensión es nula en el eje neutro y máxima en los bordes; una cara se comprime y la otra se alarga.",
+"say": "Mira esta figura del tema. En flexión pura la tensión es nula en el eje neutro y máxima en los bordes; una cara se comprime y la otra se alarga."
+},
+{
+"t": "mapa",
+"head": "Flexión: arriba comprime, abajo…",
 "items": [
-"Al flectar una viga, las fibras de un lado se alargan (tracción) y las del otro se acortan…",
-"La tensión crece linealmente con la distancia al eje neutro: σ_{x}=(M_{z})/(I_{z})y, máxima en…",
-"Por eso interesa mucha inercia con poco material, y por eso la parte central de la viga…"
+"Al flectar una viga, las fibras de un lado se alargan (tracción) y las del otro…",
+"La tensión crece linealmente con la distancia al eje neutro…",
+"Por eso interesa mucha inercia con poco material, y por eso la parte central de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: al flectar una viga, las fibras de un lado se alargan (tracción) y las del otro se acortan (compresión); en medio hay una línea sin tensión: el eje neutro, que pasa por el CDG en flexión simple. La segunda: la tensión crece linealmente con la distancia al eje neutro: σ_{x}=(M_{z})/(I_{z})y, máxima en la fibra más alejada: σ_{max}=M/W. Y la tercera: por eso interesa mucha inercia con poco material, y por eso la parte central de la viga «trabaja poco»."
+"say": "La primera idea es esta: al flectar una viga, las fibras de un lado se alargan (tracción) y las del otro se acortan (compresión); en medio hay una línea sin tensión: el eje neutro, que pasa por el CDG en flexión simple. La segunda: la tensión crece linealmente con la distancia al eje neutro: σ_{x}=(M_{z})/(I_{z})y, máxima en la fibra más alejada: σ_{max}=M/W. Y la tercera: por eso interesa mucha inercia con poco material, y por eso la parte central de la viga «trabaja poco».",
+"_head": "En pocas ideas",
+"_items": [
+"Al flectar una viga, las fibras de un lado se alargan (tracción) y las del otro se acortan…",
+"La tensión crece linealmente con la distancia al eje neutro: σ_{x}=(M_{z})/(I_{z})y, máxima en…",
+"Por eso interesa mucha inercia con poco material, y por eso la parte central de la viga…"
+]
 },
 {
 "t": "end",
@@ -1676,16 +1961,22 @@ window.REELS = [
 "say": "Vamos con flexión desviada: dos flexiones superpuestas. Si el momento no coincide con un eje principal, se descompone en M_{y} y M_{z} (cada uno produce su flexión recta) y se superpone : σ_{x}=(M_{z})/(I_{z})y+(M_{y})/(I_{y})z. El eje neutro ya no es horizontal: se obtiene igualando σ_{x}=0 y siempre está girado hacia el eje débil (I menor)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Flexión desviada: dos flexiones…",
 "items": [
-"Si el momento no coincide con un eje principal, se descompone en M_{y} y M_{z} (cada uno…",
-"El eje neutro ya no es horizontal: se obtiene igualando σ_{x}=0 y siempre está girado hacia el…",
+"Si el momento no coincide con un eje principal, se descompone en M_{y} y M_{z}…",
+"El eje neutro ya no es horizontal: se obtiene igualando σ_{x}=0 y siempre está…",
 "Las tensiones máximas están en los vértices más alejados de él."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si el momento no coincide con un eje principal, se descompone en M_{y} y M_{z} (cada uno produce su flexión recta) y se superpone : σ_{x}=(M_{z})/(I_{z})y+(M_{y})/(I_{y})z. La segunda: el eje neutro ya no es horizontal: se obtiene igualando σ_{x}=0 y siempre está girado hacia el eje débil (I menor). Y la tercera: las tensiones máximas están en los vértices más alejados de él."
+"say": "La primera idea es esta: si el momento no coincide con un eje principal, se descompone en M_{y} y M_{z} (cada uno produce su flexión recta) y se superpone : σ_{x}=(M_{z})/(I_{z})y+(M_{y})/(I_{y})z. La segunda: el eje neutro ya no es horizontal: se obtiene igualando σ_{x}=0 y siempre está girado hacia el eje débil (I menor). Y la tercera: las tensiones máximas están en los vértices más alejados de él.",
+"_head": "En pocas ideas",
+"_items": [
+"Si el momento no coincide con un eje principal, se descompone en M_{y} y M_{z} (cada uno…",
+"El eje neutro ya no es horizontal: se obtiene igualando σ_{x}=0 y siempre está girado hacia el…",
+"Las tensiones máximas están en los vértices más alejados de él."
+]
 },
 {
 "t": "end",
@@ -1713,6 +2004,14 @@ window.REELS = [
 "d": 6,
 "cap": "La sección se mantiene plana y gira; las fibras de arriba se alargan y las de abajo se acortan.",
 "say": "Vamos con flexión pura. En flexión pura no hay cortante ni axil, solo momento constante. La sección se mantiene plana y gira; las fibras de arriba se alargan y las de abajo se acortan."
+},
+{
+"t": "img",
+"src": "reels-img/t6-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se descompone el momento en los ejes principales de inercia y se suman las dos tensiones; el eje neutro queda inclinado.",
+"say": "Mira esta figura del tema. Se descompone el momento en los ejes principales de inercia y se suman las dos tensiones; el eje neutro queda inclinado."
 },
 {
 "t": "tex",
@@ -1772,6 +2071,14 @@ window.REELS = [
 "d": 6,
 "cap": "Para dimensionar, se calcula W necesario a partir del momento máximo y de la tensión admisible: W≥ M_{max}/σ_{adm}.",
 "say": "Vamos con viga de igual resistencia y tensiones de diseño. Para dimensionar, se calcula W necesario a partir del momento máximo y de la tensión admisible: W≥ M_{max}/σ_{adm}. Después se elige la sección comercial con W suficiente."
+},
+{
+"t": "img",
+"src": "reels-img/t6-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -1862,16 +2169,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Una viga con sección rectangular 100 mm (ancho, eje z) × 200 mm (canto, eje y) soporta un momento M=12 kN·m inclinado 20° respecto al eje z (eje fuerte). Comparación : si el momento actuara recto (todo según el eje fuerte), la tensión sería σ=M/(W_{z})=(12·10^{6})/(66,67·10^{6}/100)=18,0 MPa Inclinar la carga sólo 20° ha subido la tensión máxima un 62 %."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Gira el momento: el eje neutro se inclina y la tensión máxima cambia de vértice.",
+"say": "Mira esta figura del tema. Gira el momento: el eje neutro se inclina y la tensión máxima cambia de vértice."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Una viga con sección rectangular 100 mm (ancho, eje z) × 200 mm (canto, eje y)…",
-"Calcular las tensiones máximas y la posición del eje neutro, y comparar con la flexión recta.…",
+"Enunciado Una viga con sección rectangular 100 mm (ancho, eje z) × 200 mm…",
+"Calcular las tensiones máximas y la posición del eje neutro, y comparar con la…",
 "Eje neutro : (M_{z})/(I_{z})y+(M_{y})/(I_{y})z=0 ⇒…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Una viga con sección rectangular 100 mm (ancho, eje z) × 200 mm (canto, eje y) soporta un momento M=12 kN·m inclinado 20° respecto al eje z (eje fuerte). La segunda: calcular las tensiones máximas y la posición del eje neutro, y comparar con la flexión recta. ✓ Ver solución paso a paso Propiedades (ejes principales por doble simetría): I_{z}=(100·200^{3})/12=66,67·10^{6} mm^{4}, I_{y}=(200·100^{3})/12=16,67·10^{6} mm^{4} Componentes del momento : M_{z}=Mcos20^{°}=12·0,9397=11,28 kN·m, M_{y}=Msen20^{°}=12·0,342=4,10 kN·m Tensiones en el vértice más desfavorable (y=100 mm, z=50 mm): σ=(11,28·10^{6})/(66,67·10^{6})·100+(4,10·10^{6})/(16,67·10^{6})·50=16,92+12,31=29,2 MPa (y -29,2 MPa en el vértice opuesto). Y la tercera: eje neutro : (M_{z})/(I_{z})y+(M_{y})/(I_{y})z=0 ⇒ tanβ=y/z=-(M_{y}/I_{y})/(M_{z}/I_{z})=-0,246/0,169=-1,455 ⇒ el eje neutro forma 55,5^{°} con el eje z, mientras que el momento sólo está inclinado 20°: el eje neutro gira mucho más que la carga, hacia el eje débil."
+"say": "La primera idea es esta: enunciado Una viga con sección rectangular 100 mm (ancho, eje z) × 200 mm (canto, eje y) soporta un momento M=12 kN·m inclinado 20° respecto al eje z (eje fuerte). La segunda: calcular las tensiones máximas y la posición del eje neutro, y comparar con la flexión recta. ✓ Ver solución paso a paso Propiedades (ejes principales por doble simetría): I_{z}=(100·200^{3})/12=66,67·10^{6} mm^{4}, I_{y}=(200·100^{3})/12=16,67·10^{6} mm^{4} Componentes del momento : M_{z}=Mcos20^{°}=12·0,9397=11,28 kN·m, M_{y}=Msen20^{°}=12·0,342=4,10 kN·m Tensiones en el vértice más desfavorable (y=100 mm, z=50 mm): σ=(11,28·10^{6})/(66,67·10^{6})·100+(4,10·10^{6})/(16,67·10^{6})·50=16,92+12,31=29,2 MPa (y -29,2 MPa en el vértice opuesto). Y la tercera: eje neutro : (M_{z})/(I_{z})y+(M_{y})/(I_{y})z=0 ⇒ tanβ=y/z=-(M_{y}/I_{y})/(M_{z}/I_{z})=-0,246/0,169=-1,455 ⇒ el eje neutro forma 55,5^{°} con el eje z, mientras que el momento sólo está inclinado 20°: el eje neutro gira mucho más que la carga, hacia el eje débil.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Una viga con sección rectangular 100 mm (ancho, eje z) × 200 mm (canto, eje y)…",
+"Calcular las tensiones máximas y la posición del eje neutro, y comparar con la flexión recta.…",
+"Eje neutro : (M_{z})/(I_{z})y+(M_{y})/(I_{y})z=0 ⇒…"
+]
 },
 {
 "t": "end",
@@ -1901,16 +2222,30 @@ window.REELS = [
 "say": "Vamos con tensión de flexión en una viga biapoyada. El esfuerzo más importante en una viga es el momento flector máximo; con el módulo resistente de la sección se obtiene la tensión. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: reacciones, momento máximo, módulo resistente y tensión.",
+"say": "Mira esta figura del tema. Sube el paso: reacciones, momento máximo, módulo resistente y tensión."
+},
+{
+"t": "mapa",
+"head": "Tensión de flexión en una viga…",
 "items": [
-"El esfuerzo más importante en una viga es el momento flector máximo; con el módulo resistente…",
+"El esfuerzo más importante en una viga es el momento flector máximo; con el…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el esfuerzo más importante en una viga es el momento flector máximo; con el módulo resistente de la sección se obtiene la tensión. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: el esfuerzo más importante en una viga es el momento flector máximo; con el módulo resistente de la sección se obtiene la tensión. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"El esfuerzo más importante en una viga es el momento flector máximo; con el módulo resistente…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1938,6 +2273,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Calcular la distribución de tensiones tangenciales debidas al esfuerzo cortante con la fórmula de Colignon-Jourawski y combinarlas con las…",
 "say": "En un minuto, lo esencial de flexión simple: tensiones tangenciales. Objetivo: Calcular la distribución de tensiones tangenciales debidas al esfuerzo cortante con la fórmula de Colignon-Jourawski y combinarlas con las normales. La flexión simple es flexión con cortante: además de σ_{x} aparecen tensiones tangenciales τ."
+},
+{
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las alas, alejadas del eje, dan la rigidez a flexión; el alma, delgada, transmite el cortante entre ambas.",
+"say": "Mira esta figura del tema. Las alas, alejadas del eje, dan la rigidez a flexión; el alma, delgada, transmite el cortante entre ambas."
 },
 {
 "t": "steps",
@@ -1979,16 +2322,22 @@ window.REELS = [
 "say": "Vamos con cortante: deslizamiento entre capas. Cuando hay cortante V, las fibras de la viga tienden a deslizar unas sobre otras (como las hojas de un libro al flexarlo). Esa tensión tangencial vale τ=(VQ(y))/(Ib(y)) (Colignon–Jourawski), donde Q es el momento estático del área situada al otro lado de la fibra, medido respecto al eje neutro, y b el ancho en esa fibra."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cortante: deslizamiento entre…",
 "items": [
-"Cuando hay cortante V, las fibras de la viga tienden a deslizar unas sobre otras (como las…",
-"Esa tensión tangencial vale τ=(VQ(y))/(Ib(y)) (Colignon–Jourawski), donde Q es el momento…",
+"Cuando hay cortante V, las fibras de la viga tienden a deslizar unas sobre…",
+"Esa tensión tangencial vale τ=(VQ(y))/(Ib(y)) (Colignon–Jourawski), donde Q es…",
 "Es cero en las fibras extremas y máxima en el eje neutro (al contrario que σ)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando hay cortante V, las fibras de la viga tienden a deslizar unas sobre otras (como las hojas de un libro al flexarlo). La segunda: esa tensión tangencial vale τ=(VQ(y))/(Ib(y)) (Colignon–Jourawski), donde Q es el momento estático del área situada al otro lado de la fibra, medido respecto al eje neutro, y b el ancho en esa fibra. Y la tercera: es cero en las fibras extremas y máxima en el eje neutro (al contrario que σ)."
+"say": "La primera idea es esta: cuando hay cortante V, las fibras de la viga tienden a deslizar unas sobre otras (como las hojas de un libro al flexarlo). La segunda: esa tensión tangencial vale τ=(VQ(y))/(Ib(y)) (Colignon–Jourawski), donde Q es el momento estático del área situada al otro lado de la fibra, medido respecto al eje neutro, y b el ancho en esa fibra. Y la tercera: es cero en las fibras extremas y máxima en el eje neutro (al contrario que σ).",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando hay cortante V, las fibras de la viga tienden a deslizar unas sobre otras (como las…",
+"Esa tensión tangencial vale τ=(VQ(y))/(Ib(y)) (Colignon–Jourawski), donde Q es el momento…",
+"Es cero en las fibras extremas y máxima en el eje neutro (al contrario que σ)."
+]
 },
 {
 "t": "end",
@@ -2018,16 +2367,22 @@ window.REELS = [
 "say": "Vamos con uniones y combinación con σ. El flujo de cortante q=VQ/I (N/mm) es la fuerza por unidad de longitud que debe transmitir una unión (soldadura, tornillos, pegado) entre dos partes de la sección. En perfiles en I, casi todo el cortante lo lleva el alma (τ≈ V/A_{alma})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Uniones y combinación con σ",
 "items": [
-"El flujo de cortante q=VQ/I (N/mm) es la fuerza por unidad de longitud que debe transmitir una…",
+"El flujo de cortante q=VQ/I (N/mm) es la fuerza por unidad de longitud que debe…",
 "En perfiles en I, casi todo el cortante lo lleva el alma (τ≈ V/A_{alma}).",
-"En el encuentro ala–alma coexisten tensiones normales y tangenciales altas: se comprueba con…"
+"En el encuentro ala–alma coexisten tensiones normales y tangenciales altas: se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el flujo de cortante q=VQ/I (N/mm) es la fuerza por unidad de longitud que debe transmitir una unión (soldadura, tornillos, pegado) entre dos partes de la sección. La segunda: en perfiles en I, casi todo el cortante lo lleva el alma (τ≈ V/A_{alma}). Y la tercera: en el encuentro ala–alma coexisten tensiones normales y tangenciales altas: se comprueba con von Mises √(σ^{2}+3τ^{2})."
+"say": "La primera idea es esta: el flujo de cortante q=VQ/I (N/mm) es la fuerza por unidad de longitud que debe transmitir una unión (soldadura, tornillos, pegado) entre dos partes de la sección. La segunda: en perfiles en I, casi todo el cortante lo lleva el alma (τ≈ V/A_{alma}). Y la tercera: en el encuentro ala–alma coexisten tensiones normales y tangenciales altas: se comprueba con von Mises √(σ^{2}+3τ^{2}).",
+"_head": "En pocas ideas",
+"_items": [
+"El flujo de cortante q=VQ/I (N/mm) es la fuerza por unidad de longitud que debe transmitir una…",
+"En perfiles en I, casi todo el cortante lo lleva el alma (τ≈ V/A_{alma}).",
+"En el encuentro ala–alma coexisten tensiones normales y tangenciales altas: se comprueba con…"
+]
 },
 {
 "t": "end",
@@ -2055,6 +2410,14 @@ window.REELS = [
 "d": 6,
 "cap": "Su valor no es uniforme: es máximo en el eje neutro y nulo en los bordes libres.",
 "say": "Vamos con tensión tangencial en una viga. Al flectar, el cortante genera tensiones tangenciales en la sección. Su valor no es uniforme: es máximo en el eje neutro y nulo en los bordes libres."
+},
+{
+"t": "img",
+"src": "reels-img/t7-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La tensión tangencial es cero en las caras libres y alcanza 1,5 veces el valor medio V/A en el centro de una sección rectangular.",
+"say": "Mira esta figura del tema. La tensión tangencial es cero en las caras libres y alcanza 1,5 veces el valor medio V/A en el centro de una sección rectangular."
 },
 {
 "t": "tex",
@@ -2152,6 +2515,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t7-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2200,16 +2571,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Una viga de sección rectangular 120 × 300 mm (ancho × canto) soporta en una sección V=90 kN y M=75 kN·m. a) Distribución de tensiones tangenciales y su valor máximo. b) Tensión normal máxima. c) Comprobar por von Mises en la fibra extrema, en el eje neutro y a media altura (y = 75 mm), para un acero S275. ✓ Ver solución paso a paso Propiedades : A=120·300=36000 mm², I=(120·300^{3})/12=270·10^{6} mm⁴, W=I/150=1,8·10^{6} mm³. a) Distribución parabólica: τ_{max}=3V/2A=(3·90000)/(2·36000)=3,75 MPa en el eje neutro; τ=0 en las fibras extremas. Observación : en una sección maciza las tangenciales son casi irrelevantes frente a las normales."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Una viga de sección rectangular 120 × 300 mm (ancho × canto) soporta en una sección…",
+"Enunciado Una viga de sección rectangular 120 × 300 mm (ancho × canto) soporta…",
 "A media altura (y=75 mm, es decir 2y/h=0,5): τ=3,75[1-0,5^{2}]=2,81 MPa. b)…",
-"Observación : en una sección maciza las tangenciales son casi irrelevantes frente a las…"
+"Observación : en una sección maciza las tangenciales son casi irrelevantes…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Una viga de sección rectangular 120 × 300 mm (ancho × canto) soporta en una sección V=90 kN y M=75 kN·m. a) Distribución de tensiones tangenciales y su valor máximo. b) Tensión normal máxima. c) Comprobar por von Mises en la fibra extrema, en el eje neutro y a media altura (y = 75 mm), para un acero S275. ✓ Ver solución paso a paso Propiedades : A=120·300=36000 mm², I=(120·300^{3})/12=270·10^{6} mm⁴, W=I/150=1,8·10^{6} mm³. a) Distribución parabólica: τ_{max}=3V/2A=(3·90000)/(2·36000)=3,75 MPa en el eje neutro; τ=0 en las fibras extremas. La segunda: A media altura (y=75 mm, es decir 2y/h=0,5): τ=3,75[1-0,5^{2}]=2,81 MPa. b) σ_{max}=M/W=(75·10^{6})/(1,8·10^{6})=41,7 MPa (tracción abajo, compresión arriba). c) Von Mises en los tres puntos: Punto σ (MPa) τ (MPa) σ_{eq}=√(σ^{2}+3τ^{2}) Fibra extrema (y = 150) 41,7 0 41,7 Media altura (y = 75) 20,8 2,81 21,4 Eje neutro (y = 0) 0 3,75 6,5 El punto crítico es la fibra extrema, con 41,7 MPa frente a f_{yd}=275/1,05=261,9 MPa ⇒ aprovechamiento del 16 %: la sección va holgada. Y la tercera: observación : en una sección maciza las tangenciales son casi irrelevantes frente a las normales."
+"say": "La primera idea es esta: enunciado Una viga de sección rectangular 120 × 300 mm (ancho × canto) soporta en una sección V=90 kN y M=75 kN·m. a) Distribución de tensiones tangenciales y su valor máximo. b) Tensión normal máxima. c) Comprobar por von Mises en la fibra extrema, en el eje neutro y a media altura (y = 75 mm), para un acero S275. ✓ Ver solución paso a paso Propiedades : A=120·300=36000 mm², I=(120·300^{3})/12=270·10^{6} mm⁴, W=I/150=1,8·10^{6} mm³. a) Distribución parabólica: τ_{max}=3V/2A=(3·90000)/(2·36000)=3,75 MPa en el eje neutro; τ=0 en las fibras extremas. La segunda: A media altura (y=75 mm, es decir 2y/h=0,5): τ=3,75[1-0,5^{2}]=2,81 MPa. b) σ_{max}=M/W=(75·10^{6})/(1,8·10^{6})=41,7 MPa (tracción abajo, compresión arriba). c) Von Mises en los tres puntos: Punto σ (MPa) τ (MPa) σ_{eq}=√(σ^{2}+3τ^{2}) Fibra extrema (y = 150) 41,7 0 41,7 Media altura (y = 75) 20,8 2,81 21,4 Eje neutro (y = 0) 0 3,75 6,5 El punto crítico es la fibra extrema, con 41,7 MPa frente a f_{yd}=275/1,05=261,9 MPa ⇒ aprovechamiento del 16 %: la sección va holgada. Y la tercera: observación : en una sección maciza las tangenciales son casi irrelevantes frente a las normales.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Una viga de sección rectangular 120 × 300 mm (ancho × canto) soporta en una sección…",
+"A media altura (y=75 mm, es decir 2y/h=0,5): τ=3,75[1-0,5^{2}]=2,81 MPa. b)…",
+"Observación : en una sección maciza las tangenciales son casi irrelevantes frente a las…"
+]
 },
 {
 "t": "end",
@@ -2239,16 +2616,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de flexión compuesta y núcleo central. Objetivo: Combinar esfuerzo axil y momentos flectores, localizar el eje neutro desplazado y determinar el núcleo central de la sección. La flexión compuesta es la superposición de axil y flexión, que es lo que ocurre en pilares, zapatas, presas y en cualquier carga excéntrica."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Flexión compuesta y núcleo…",
 "items": [
-"Objetivo: Combinar esfuerzo axil y momentos flectores, localizar el eje neutro desplazado y…",
-"La flexión compuesta es la superposición de axil y flexión, que es lo que ocurre en pilares…",
+"Objetivo: Combinar esfuerzo axil y momentos flectores, localizar el eje neutro…",
+"La flexión compuesta es la superposición de axil y flexión, que es lo que…",
 "σ_{x}=N/A+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Combinar esfuerzo axil y momentos flectores, localizar el eje neutro desplazado y determinar el núcleo central de la sección. La segunda: la flexión compuesta es la superposición de axil y flexión, que es lo que ocurre en pilares, zapatas, presas y en cualquier carga excéntrica. Y la tercera: σ_{x}=N/A+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z."
+"say": "La primera idea es esta: objetivo: Combinar esfuerzo axil y momentos flectores, localizar el eje neutro desplazado y determinar el núcleo central de la sección. La segunda: la flexión compuesta es la superposición de axil y flexión, que es lo que ocurre en pilares, zapatas, presas y en cualquier carga excéntrica. Y la tercera: σ_{x}=N/A+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Combinar esfuerzo axil y momentos flectores, localizar el eje neutro desplazado y…",
+"La flexión compuesta es la superposición de axil y flexión, que es lo que ocurre en pilares…",
+"σ_{x}=N/A+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z"
+]
 },
 {
 "t": "end",
@@ -2278,16 +2661,30 @@ window.REELS = [
 "say": "Vamos con carga excéntrica = axil + momento. Una carga N aplicada fuera del CDG (a una distancia e) equivale a la misma carga en el CDG más un momento Ne. Las tensiones se suman: σ_{x}=()/NA+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mientras el punto de aplicación quede dentro del núcleo central, la sección entera permanece comprimida.",
+"say": "Mira esta figura del tema. Mientras el punto de aplicación quede dentro del núcleo central, la sección entera permanece comprimida."
+},
+{
+"t": "mapa",
+"head": "Carga excéntrica = axil +…",
 "items": [
-"Una carga N aplicada fuera del CDG (a una distancia e) equivale a la misma carga en el CDG más…",
+"Una carga N aplicada fuera del CDG (a una distancia e) equivale a la misma…",
 "Las tensiones se suman: σ_{x}=()/NA+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z.",
-"En un pilar de hormigón o de fábrica, que no resisten tracción, interesa que toda la sección…"
+"En un pilar de hormigón o de fábrica, que no resisten tracción, interesa que…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una carga N aplicada fuera del CDG (a una distancia e) equivale a la misma carga en el CDG más un momento Ne. La segunda: las tensiones se suman: σ_{x}=()/NA+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z. Y la tercera: en un pilar de hormigón o de fábrica, que no resisten tracción, interesa que toda la sección quede comprimida: eso exige que la carga esté dentro de una zona alrededor del CDG, el núcleo central."
+"say": "La primera idea es esta: una carga N aplicada fuera del CDG (a una distancia e) equivale a la misma carga en el CDG más un momento Ne. La segunda: las tensiones se suman: σ_{x}=()/NA+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z. Y la tercera: en un pilar de hormigón o de fábrica, que no resisten tracción, interesa que toda la sección quede comprimida: eso exige que la carga esté dentro de una zona alrededor del CDG, el núcleo central.",
+"_head": "En pocas ideas",
+"_items": [
+"Una carga N aplicada fuera del CDG (a una distancia e) equivale a la misma carga en el CDG más…",
+"Las tensiones se suman: σ_{x}=()/NA+(M_{z})/(I_{z})y+(M_{y})/(I_{y})z.",
+"En un pilar de hormigón o de fábrica, que no resisten tracción, interesa que toda la sección…"
+]
 },
 {
 "t": "end",
@@ -2317,16 +2714,30 @@ window.REELS = [
 "say": "Vamos con núcleo central. El núcleo central es el conjunto de puntos de aplicación de la carga para los que el eje neutro queda fuera de la sección (o tangente). Para un rectángulo b× h es un rombo con vértices a ± h/6 y ± b/6 (regla del «tercio medio» en cada dirección); para un círculo de diámetro d es un círculo de radio d/8."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Arrastra el punto de aplicación: dentro del rombo toda la sección está comprimida; fuera, el eje neutro cruza la sección.",
+"say": "Mira esta figura del tema. Arrastra el punto de aplicación: dentro del rombo toda la sección está comprimida; fuera, el eje neutro cruza la sección."
+},
+{
+"t": "mapa",
+"head": "Núcleo central",
 "items": [
-"El núcleo central es el conjunto de puntos de aplicación de la carga para los que el eje…",
-"Para un rectángulo b× h es un rombo con vértices a ± h/6 y ± b/6 (regla del «tercio medio» en…",
+"El núcleo central es el conjunto de puntos de aplicación de la carga para los…",
+"Para un rectángulo b× h es un rombo con vértices a ± h/6 y ± b/6 (regla del…",
 "Fuera del núcleo aparece tracción y el eje neutro corta la sección."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el núcleo central es el conjunto de puntos de aplicación de la carga para los que el eje neutro queda fuera de la sección (o tangente). La segunda: para un rectángulo b× h es un rombo con vértices a ± h/6 y ± b/6 (regla del «tercio medio» en cada dirección); para un círculo de diámetro d es un círculo de radio d/8. Y la tercera: fuera del núcleo aparece tracción y el eje neutro corta la sección."
+"say": "La primera idea es esta: el núcleo central es el conjunto de puntos de aplicación de la carga para los que el eje neutro queda fuera de la sección (o tangente). La segunda: para un rectángulo b× h es un rombo con vértices a ± h/6 y ± b/6 (regla del «tercio medio» en cada dirección); para un círculo de diámetro d es un círculo de radio d/8. Y la tercera: fuera del núcleo aparece tracción y el eje neutro corta la sección.",
+"_head": "En pocas ideas",
+"_items": [
+"El núcleo central es el conjunto de puntos de aplicación de la carga para los que el eje…",
+"Para un rectángulo b× h es un rombo con vértices a ± h/6 y ± b/6 (regla del «tercio medio» en…",
+"Fuera del núcleo aparece tracción y el eje neutro corta la sección."
+]
 },
 {
 "t": "end",
@@ -2414,15 +2825,28 @@ window.REELS = [
 "say": "Vamos con muros y pilares. En un pilar cargado excéntricamente, se calcula la tensión en las dos caras extremas. Si ambas son de compresión, la sección trabaja bien; si una es de tracción, hay que comprobar el material."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Muros y pilares",
 "items": [
-"En un pilar cargado excéntricamente, se calcula la tensión en las dos caras extremas.",
-"Si ambas son de compresión, la sección trabaja bien; si una es de tracción, hay que comprobar…"
+"En un pilar cargado excéntricamente, se calcula la tensión en las dos caras…",
+"Si ambas son de compresión, la sección trabaja bien; si una es de tracción, hay…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un pilar cargado excéntricamente, se calcula la tensión en las dos caras extremas. La segunda: si ambas son de compresión, la sección trabaja bien; si una es de tracción, hay que comprobar el material."
+"say": "La primera idea es esta: en un pilar cargado excéntricamente, se calcula la tensión en las dos caras extremas. La segunda: si ambas son de compresión, la sección trabaja bien; si una es de tracción, hay que comprobar el material.",
+"_head": "En pocas ideas",
+"_items": [
+"En un pilar cargado excéntricamente, se calcula la tensión en las dos caras extremas.",
+"Si ambas son de compresión, la sección trabaja bien; si una es de tracción, hay que comprobar…"
+]
 },
 {
 "t": "end",
@@ -2499,16 +2923,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Un pilar de hormigón en masa de sección rectangular 300 × 400 mm (b × h) recibe una carga de compresión N=-600 kN aplicada con una excentricidad e=80 mm respecto al eje fuerte (canto h = 400 mm). a) Tensiones en los bordes. b) ¿Hay tracciones? c) ¿Cuál es la excentricidad máxima admisible y dónde está el eje neutro? ✓ Ver solución paso a paso Propiedades : A=300·400=120000 mm², I_{z}=(300·400^{3})/12=1600·10^{6} mm⁴, W=I/200=8·10^{6} mm³. a) Momento equivalente: M=Ne=600·0,08=48 kN·m (en valor absoluto). σ=N/A±M/W=(-600000)/120000±(48·10^{6})/(8·10^{6})=-5±6 σ_{borde comprimido}=-11 MPa, σ_{borde opuesto}=+1 MPa (tracción) b) Sí hay tracciones (+1 MPa), lo que es inadmisible en hormigón en masa. Se ve también con el criterio del núcleo: h/6=400/6=66,7 mm fuera del núcleo central. c) La excentricidad máxima admisible es precisamente (e_{max}=h/6=66,7 mm: con ella, la tensión en el borde opuesto es exactamente cero y toda la sección queda comprimida."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Una fuerza axil aplicada con excentricidad produce en la sección un axil y un momento, y sus tensiones se superponen.",
+"say": "Mira esta figura del tema. Una fuerza axil aplicada con excentricidad produce en la sección un axil y un momento, y sus tensiones se superponen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Un pilar de hormigón en masa de sección rectangular 300 × 400 mm (b × h) recibe una…",
-"Se ve también con el criterio del núcleo: h/6=400/6=66,7 mm fuera del núcleo central. c) La…",
+"Enunciado Un pilar de hormigón en masa de sección rectangular 300 × 400 mm (b ×…",
+"Se ve también con el criterio del núcleo: h/6=400/6=66,7 mm fuera del núcleo…",
 "Con la excentricidad real de 80 mm, el eje neutro está en…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Un pilar de hormigón en masa de sección rectangular 300 × 400 mm (b × h) recibe una carga de compresión N=-600 kN aplicada con una excentricidad e=80 mm respecto al eje fuerte (canto h = 400 mm). a) Tensiones en los bordes. b) ¿Hay tracciones? c) ¿Cuál es la excentricidad máxima admisible y dónde está el eje neutro? ✓ Ver solución paso a paso Propiedades : A=300·400=120000 mm², I_{z}=(300·400^{3})/12=1600·10^{6} mm⁴, W=I/200=8·10^{6} mm³. a) Momento equivalente: M=Ne=600·0,08=48 kN·m (en valor absoluto). σ=N/A±M/W=(-600000)/120000±(48·10^{6})/(8·10^{6})=-5±6 σ_{borde comprimido}=-11 MPa, σ_{borde opuesto}=+1 MPa (tracción) b) Sí hay tracciones (+1 MPa), lo que es inadmisible en hormigón en masa. La segunda: se ve también con el criterio del núcleo: h/6=400/6=66,7 mm fuera del núcleo central. c) La excentricidad máxima admisible es precisamente (e_{max}=h/6=66,7 mm: con ella, la tensión en el borde opuesto es exactamente cero y toda la sección queda comprimida. Y la tercera: con la excentricidad real de 80 mm, el eje neutro está en y_{0}=-(i_{z}^{2})/e=-(I_{z}/A)/e=-(1600·10^{6}/120000)/80=-13333/80=-166,7 mm es decir, a 166,7 mm del CDG hacia el lado comprimido, dentro de la sección (que llega hasta ±200 mm): por eso aparece esa franja de 33 mm traccionada."
+"say": "La primera idea es esta: enunciado Un pilar de hormigón en masa de sección rectangular 300 × 400 mm (b × h) recibe una carga de compresión N=-600 kN aplicada con una excentricidad e=80 mm respecto al eje fuerte (canto h = 400 mm). a) Tensiones en los bordes. b) ¿Hay tracciones? c) ¿Cuál es la excentricidad máxima admisible y dónde está el eje neutro? ✓ Ver solución paso a paso Propiedades : A=300·400=120000 mm², I_{z}=(300·400^{3})/12=1600·10^{6} mm⁴, W=I/200=8·10^{6} mm³. a) Momento equivalente: M=Ne=600·0,08=48 kN·m (en valor absoluto). σ=N/A±M/W=(-600000)/120000±(48·10^{6})/(8·10^{6})=-5±6 σ_{borde comprimido}=-11 MPa, σ_{borde opuesto}=+1 MPa (tracción) b) Sí hay tracciones (+1 MPa), lo que es inadmisible en hormigón en masa. La segunda: se ve también con el criterio del núcleo: h/6=400/6=66,7 mm fuera del núcleo central. c) La excentricidad máxima admisible es precisamente (e_{max}=h/6=66,7 mm: con ella, la tensión en el borde opuesto es exactamente cero y toda la sección queda comprimida. Y la tercera: con la excentricidad real de 80 mm, el eje neutro está en y_{0}=-(i_{z}^{2})/e=-(I_{z}/A)/e=-(1600·10^{6}/120000)/80=-13333/80=-166,7 mm es decir, a 166,7 mm del CDG hacia el lado comprimido, dentro de la sección (que llega hasta ±200 mm): por eso aparece esa franja de 33 mm traccionada.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Un pilar de hormigón en masa de sección rectangular 300 × 400 mm (b × h) recibe una…",
+"Se ve también con el criterio del núcleo: h/6=400/6=66,7 mm fuera del núcleo central. c) La…",
+"Con la excentricidad real de 80 mm, el eje neutro está en…"
+]
 },
 {
 "t": "end",
@@ -2538,16 +2976,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de deformaciones debidas a flexión y fuerzas virtuales. Objetivo: Calcular giros y desplazamientos en vigas y pórticos isostáticos por integración de la elástica y, sobre todo, con el teorema de las fuerzas virtuales. Además de resistir, una estructura debe deformarse poco."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Variando la luz y la rigidez se ve cómo cambia la elástica.",
+"say": "Mira esta figura del tema. Variando la luz y la rigidez se ve cómo cambia la elástica."
+},
+{
+"t": "mapa",
+"head": "Deformaciones debidas a flexión…",
 "items": [
-"Objetivo: Calcular giros y desplazamientos en vigas y pórticos isostáticos por integración de…",
+"Objetivo: Calcular giros y desplazamientos en vigas y pórticos isostáticos por…",
 "Además de resistir, una estructura debe deformarse poco .",
 "EI(d^{2}v)/(dx^{2})=M(x)"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Calcular giros y desplazamientos en vigas y pórticos isostáticos por integración de la elástica y, sobre todo, con el teorema de las fuerzas virtuales. La segunda: además de resistir, una estructura debe deformarse poco. Y la tercera: EI(d^{2}v)/(dx^{2})=M(x)."
+"say": "La primera idea es esta: objetivo: Calcular giros y desplazamientos en vigas y pórticos isostáticos por integración de la elástica y, sobre todo, con el teorema de las fuerzas virtuales. La segunda: además de resistir, una estructura debe deformarse poco. Y la tercera: EI(d^{2}v)/(dx^{2})=M(x).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Calcular giros y desplazamientos en vigas y pórticos isostáticos por integración de…",
+"Además de resistir, una estructura debe deformarse poco .",
+"EI(d^{2}v)/(dx^{2})=M(x)"
+]
 },
 {
 "t": "end",
@@ -2577,16 +3029,22 @@ window.REELS = [
 "say": "Vamos con la flecha: cuánto se curva una viga. Una viga cargada se deforma: su eje describe la elástica v(x), cuya curvatura es proporcional al momento: EIv''=M(x). Integrar dos veces (con las condiciones de contorno) da el giro θ=v' y la flecha v."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La flecha: cuánto se curva una…",
 "items": [
-"Una viga cargada se deforma: su eje describe la elástica v(x), cuya curvatura es proporcional…",
-"Integrar dos veces (con las condiciones de contorno) da el giro θ=v' y la flecha v.",
-"Para casos típicos hay fórmulas: biapoyada con q: δ=(5qL^{4})/384EI; biapoyada con P centrada…"
+"Una viga cargada se deforma: su eje describe la elástica v(x), cuya curvatura…",
+"Integrar dos veces (con las condiciones de contorno) da el giro θ=v' y la…",
+"Para casos típicos hay fórmulas: biapoyada con q: δ=(5qL^{4})/384EI; biapoyada…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una viga cargada se deforma: su eje describe la elástica v(x), cuya curvatura es proporcional al momento: EIv''=M(x). La segunda: integrar dos veces (con las condiciones de contorno) da el giro θ=v' y la flecha v. Y la tercera: para casos típicos hay fórmulas: biapoyada con q: δ=(5qL^{4})/384EI; biapoyada con P centrada: (PL^{3})/48EI; ménsula con P en la punta: (PL^{3})/3EI."
+"say": "La primera idea es esta: una viga cargada se deforma: su eje describe la elástica v(x), cuya curvatura es proporcional al momento: EIv''=M(x). La segunda: integrar dos veces (con las condiciones de contorno) da el giro θ=v' y la flecha v. Y la tercera: para casos típicos hay fórmulas: biapoyada con q: δ=(5qL^{4})/384EI; biapoyada con P centrada: (PL^{3})/48EI; ménsula con P en la punta: (PL^{3})/3EI.",
+"_head": "En pocas ideas",
+"_items": [
+"Una viga cargada se deforma: su eje describe la elástica v(x), cuya curvatura es proporcional…",
+"Integrar dos veces (con las condiciones de contorno) da el giro θ=v' y la flecha v.",
+"Para casos típicos hay fórmulas: biapoyada con q: δ=(5qL^{4})/384EI; biapoyada con P centrada…"
+]
 },
 {
 "t": "end",
@@ -2616,16 +3074,30 @@ window.REELS = [
 "say": "Vamos con fuerzas virtuales: el método general. Para un desplazamiento en un punto cualquiera: se aplica en ese punto y dirección una carga virtual unidad (un momento unidad si se pide un giro) sobre la estructura descargada y se calcula su ley de momentos M^{*}(x). Entonces 1·δ=Σ∫(M^{*}M)/EIdx, con M el momento de las cargas reales."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El desplazamiento de un punto se obtiene multiplicando el diagrama de momentos real por el de una carga virtual unidad aplicada allí.",
+"say": "Mira esta figura del tema. El desplazamiento de un punto se obtiene multiplicando el diagrama de momentos real por el de una carga virtual unidad aplicada allí."
+},
+{
+"t": "mapa",
+"head": "Fuerzas virtuales: el método…",
 "items": [
-"Para un desplazamiento en un punto cualquiera: se aplica en ese punto y dirección una carga…",
+"Para un desplazamiento en un punto cualquiera: se aplica en ese punto y…",
 "Entonces 1·δ=Σ∫(M^{*}M)/EIdx, con M el momento de las cargas reales.",
-"Las integrales se resuelven con la tabla de Mohr (p. ej., triángulo × triángulo con el mismo…"
+"Las integrales se resuelven con la tabla de Mohr (p. ej., triángulo × triángulo…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para un desplazamiento en un punto cualquiera: se aplica en ese punto y dirección una carga virtual unidad (un momento unidad si se pide un giro) sobre la estructura descargada y se calcula su ley de momentos M^{*}(x). La segunda: entonces 1·δ=Σ∫(M^{*}M)/EIdx, con M el momento de las cargas reales. Y la tercera: las integrales se resuelven con la tabla de Mohr (p. ej., triángulo × triángulo con el mismo vértice: ()/L3M^{*}M)."
+"say": "La primera idea es esta: para un desplazamiento en un punto cualquiera: se aplica en ese punto y dirección una carga virtual unidad (un momento unidad si se pide un giro) sobre la estructura descargada y se calcula su ley de momentos M^{*}(x). La segunda: entonces 1·δ=Σ∫(M^{*}M)/EIdx, con M el momento de las cargas reales. Y la tercera: las integrales se resuelven con la tabla de Mohr (p. ej., triángulo × triángulo con el mismo vértice: ()/L3M^{*}M).",
+"_head": "En pocas ideas",
+"_items": [
+"Para un desplazamiento en un punto cualquiera: se aplica en ese punto y dirección una carga…",
+"Entonces 1·δ=Σ∫(M^{*}M)/EIdx, con M el momento de las cargas reales.",
+"Las integrales se resuelven con la tabla de Mohr (p. ej., triángulo × triángulo con el mismo…"
+]
 },
 {
 "t": "end",
@@ -2653,6 +3125,14 @@ window.REELS = [
 "d": 6,
 "cap": "Integrando una vez se obtiene el giro θ=dv/dx y otra vez la flecha v.",
 "say": "Vamos con deformación de vigas: la ecuación diferencial. La curva de deformación de una viga, v(x), se obtiene integrando la curvatura, que es proporcional al momento flector. Integrando una vez se obtiene el giro θ=dv/dx y otra vez la flecha v."
+},
+{
+"t": "img",
+"src": "reels-img/t9-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La deformada se obtiene integrando la curvatura M/(EI); la flecha crece con L⁴ y baja con la rigidez EI.",
+"say": "Mira esta figura del tema. La deformada se obtiene integrando la curvatura M/(EI); la flecha crece con L⁴ y baja con la rigidez EI."
 },
 {
 "t": "tex",
@@ -2700,6 +3180,14 @@ window.REELS = [
 "d": 6,
 "cap": "El método de Mohr (carga unitaria o fuerzas virtuales) calcula un desplazamiento concreto sin resolver toda la curva.",
 "say": "Vamos con teorema de Mohr y fuerzas virtuales. El método de Mohr (carga unitaria o fuerzas virtuales) calcula un desplazamiento concreto sin resolver toda la curva. Se aplica una carga unitaria en el punto buscado y se integra el producto de los momentos."
+},
+{
+"t": "img",
+"src": "reels-img/t9-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "tex",
@@ -2800,16 +3288,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Convocatoria de junio de 2023, parcial 1, problema 2) Obtener, mediante el teorema de las fuerzas virtuales, el desplazamiento vertical del punto C en una ménsula de longitud 2L con una carga puntual P en su extremo. Datos: E=210 GPa, I=8,356·10^{-5} m⁴, L=2 m, P=10 kN."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Convocatoria de junio de 2023, parcial 1, problema 2) Obtener, mediante el teorema…",
+"Enunciado (Convocatoria de junio de 2023, parcial 1, problema 2) Obtener…",
 "Datos: E=210 GPa, I=8,356·10^{-5} m⁴, L=2 m, P=10 kN.",
-"Despreciar las deformaciones debidas al axil. ✓ Ver solución paso a paso Sistema real."
+"Despreciar las deformaciones debidas al axil. ✓ Ver solución paso a paso…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Convocatoria de junio de 2023, parcial 1, problema 2) Obtener, mediante el teorema de las fuerzas virtuales, el desplazamiento vertical del punto C en una ménsula de longitud 2L con una carga puntual P en su extremo. La segunda: datos: E=210 GPa, I=8,356·10^{-5} m⁴, L=2 m, P=10 kN. Y la tercera: despreciar las deformaciones debidas al axil. ✓ Ver solución paso a paso Sistema real."
+"say": "La primera idea es esta: enunciado (Convocatoria de junio de 2023, parcial 1, problema 2) Obtener, mediante el teorema de las fuerzas virtuales, el desplazamiento vertical del punto C en una ménsula de longitud 2L con una carga puntual P en su extremo. La segunda: datos: E=210 GPa, I=8,356·10^{-5} m⁴, L=2 m, P=10 kN. Y la tercera: despreciar las deformaciones debidas al axil. ✓ Ver solución paso a paso Sistema real.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Convocatoria de junio de 2023, parcial 1, problema 2) Obtener, mediante el teorema…",
+"Datos: E=210 GPa, I=8,356·10^{-5} m⁴, L=2 m, P=10 kN.",
+"Despreciar las deformaciones debidas al axil. ✓ Ver solución paso a paso Sistema real."
+]
 },
 {
 "t": "end",
@@ -2839,16 +3333,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de dimensionado de elementos estructurales. Objetivo: Comprobar y dimensionar secciones metálicas frente a los esfuerzos combinados, aplicando los criterios normativos de resistencia y los estados límite de servicio. Dimensionar es responder a dos preguntas: ¿resiste?"
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Dimensionado de elementos…",
 "items": [
-"Objetivo: Comprobar y dimensionar secciones metálicas frente a los esfuerzos combinados…",
+"Objetivo: Comprobar y dimensionar secciones metálicas frente a los esfuerzos…",
 "Dimensionar es responder a dos preguntas: ¿resiste?",
 "(estado límite último, ELU) y ¿se deforma poco?"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Comprobar y dimensionar secciones metálicas frente a los esfuerzos combinados, aplicando los criterios normativos de resistencia y los estados límite de servicio. La segunda: dimensionar es responder a dos preguntas: ¿resiste? Y la tercera: (estado límite último, ELU) y ¿se deforma poco?"
+"say": "La primera idea es esta: objetivo: Comprobar y dimensionar secciones metálicas frente a los esfuerzos combinados, aplicando los criterios normativos de resistencia y los estados límite de servicio. La segunda: dimensionar es responder a dos preguntas: ¿resiste? Y la tercera: (estado límite último, ELU) y ¿se deforma poco?",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Comprobar y dimensionar secciones metálicas frente a los esfuerzos combinados…",
+"Dimensionar es responder a dos preguntas: ¿resiste?",
+"(estado límite último, ELU) y ¿se deforma poco?"
+]
 },
 {
 "t": "end",
@@ -2878,16 +3378,30 @@ window.REELS = [
 "say": "Vamos con dimensionar es comprobar tres cosas. Dimensionar un elemento es elegir una sección que cumpla tres comprobaciones: (1) resistencia (tensiones o esfuerzos por debajo de los límites de cálculo), (2) cortante y (3) deformación (flecha máxima admisible, p. ej. Se trabaja con acciones mayoradas para la resistencia (γ_{G}=1,35 para permanentes, γ_{Q}=1,5 para variables) y con acciones sin mayorar para la flecha (estado límite de servicio)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada condición da un tamaño mínimo; la sección final es la que cumple todas.",
+"say": "Mira esta figura del tema. Cada condición da un tamaño mínimo; la sección final es la que cumple todas."
+},
+{
+"t": "mapa",
+"head": "Dimensionar es comprobar tres…",
 "items": [
-"Dimensionar un elemento es elegir una sección que cumpla tres comprobaciones: (1) resistencia…",
-"Se trabaja con acciones mayoradas para la resistencia (γ_{G}=1,35 para permanentes, γ_{Q}=1,5…",
+"Dimensionar un elemento es elegir una sección que cumpla tres comprobaciones…",
+"Se trabaja con acciones mayoradas para la resistencia (γ_{G}=1,35 para…",
 "La resistencia de cálculo del acero es f_{yd}=f_{y}/γ_{M0} (S275: 261,9 MPa)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: dimensionar un elemento es elegir una sección que cumpla tres comprobaciones: (1) resistencia (tensiones o esfuerzos por debajo de los límites de cálculo), (2) cortante y (3) deformación (flecha máxima admisible, p. ej. La segunda: se trabaja con acciones mayoradas para la resistencia (γ_{G}=1,35 para permanentes, γ_{Q}=1,5 para variables) y con acciones sin mayorar para la flecha (estado límite de servicio). Y la tercera: la resistencia de cálculo del acero es f_{yd}=f_{y}/γ_{M0} (S275: 261,9 MPa)."
+"say": "La primera idea es esta: dimensionar un elemento es elegir una sección que cumpla tres comprobaciones: (1) resistencia (tensiones o esfuerzos por debajo de los límites de cálculo), (2) cortante y (3) deformación (flecha máxima admisible, p. ej. La segunda: se trabaja con acciones mayoradas para la resistencia (γ_{G}=1,35 para permanentes, γ_{Q}=1,5 para variables) y con acciones sin mayorar para la flecha (estado límite de servicio). Y la tercera: la resistencia de cálculo del acero es f_{yd}=f_{y}/γ_{M0} (S275: 261,9 MPa).",
+"_head": "En pocas ideas",
+"_items": [
+"Dimensionar un elemento es elegir una sección que cumpla tres comprobaciones: (1) resistencia…",
+"Se trabaja con acciones mayoradas para la resistencia (γ_{G}=1,35 para permanentes, γ_{Q}=1,5…",
+"La resistencia de cálculo del acero es f_{yd}=f_{y}/γ_{M0} (S275: 261,9 MPa)."
+]
 },
 {
 "t": "end",
@@ -2917,16 +3431,30 @@ window.REELS = [
 "say": "Vamos con orden de trabajo en un examen. (1) Esfuerzos de cálculo M_{Ed}, V_{Ed} en la sección crítica. (2) Módulo necesario W_{nec}=M_{Ed}/f_{yd} y preselección de perfil en el prontuario."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Orden de trabajo en un examen",
 "items": [
 "(1) Esfuerzos de cálculo M_{Ed}, V_{Ed} en la sección crítica.",
-"(2) Módulo necesario W_{nec}=M_{Ed}/f_{yd} y preselección de perfil en el prontuario.",
+"(2) Módulo necesario W_{nec}=M_{Ed}/f_{yd} y preselección de perfil en el…",
 "(3) Comprobación de σ con W_{el} del perfil elegido."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: (1) Esfuerzos de cálculo M_{Ed}, V_{Ed} en la sección crítica. La segunda: (2) Módulo necesario W_{nec}=M_{Ed}/f_{yd} y preselección de perfil en el prontuario. Y la tercera: (3) Comprobación de σ con W_{el} del perfil elegido."
+"say": "La primera idea es esta: (1) Esfuerzos de cálculo M_{Ed}, V_{Ed} en la sección crítica. La segunda: (2) Módulo necesario W_{nec}=M_{Ed}/f_{yd} y preselección de perfil en el prontuario. Y la tercera: (3) Comprobación de σ con W_{el} del perfil elegido.",
+"_head": "En pocas ideas",
+"_items": [
+"(1) Esfuerzos de cálculo M_{Ed}, V_{Ed} en la sección crítica.",
+"(2) Módulo necesario W_{nec}=M_{Ed}/f_{yd} y preselección de perfil en el prontuario.",
+"(3) Comprobación de σ con W_{el} del perfil elegido."
+]
 },
 {
 "t": "end",
@@ -2954,6 +3482,14 @@ window.REELS = [
 "d": 6,
 "cap": "Comprobar consiste en verificar una sección ya elegida.",
 "say": "Vamos con dimensionar frente a comprobar. Dimensionar consiste en elegir la sección para que la tensión no supere la admisible. Comprobar consiste en verificar una sección ya elegida."
+},
+{
+"t": "img",
+"src": "reels-img/t10-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La carga crítica de Euler cae con el cuadrado de la longitud; en barras esbeltas supera enseguida al límite del material.",
+"say": "Mira esta figura del tema. La carga crítica de Euler cae con el cuadrado de la longitud; en barras esbeltas supera enseguida al límite del material."
 },
 {
 "t": "tex",
@@ -3055,6 +3591,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t10-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cambia la luz y las cargas: el perfil mínimo es el que cumple resistencia, cortante y flecha a la vez.",
+"say": "Mira esta figura del tema. Cambia la luz y las cargas: el perfil mínimo es el que cumple resistencia, cortante y flecha a la vez."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -3103,16 +3647,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado Viga biapoyada de 6 m de luz, acero S275 (f_{y}=275 MPa, γ_{M0}=1,05, E=210 GPa), que soporta una carga uniforme característica de 12 kN/m (toda variable). Dimensionar el perfil IPE comprobando resistencia y flecha (δ≤ L/300)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado Viga biapoyada de 6 m de luz, acero S275 (f_{y}=275 MPa, γ_{M0}=1,05, E=210 GPa)…",
+"Enunciado Viga biapoyada de 6 m de luz, acero S275 (f_{y}=275 MPa, γ_{M0}=1,05…",
 "Dimensionar el perfil IPE comprobando resistencia y flecha (δ≤ L/300).",
-"Datos de perfiles: IPE 240 (W_{el}=324 cm³, I=3892 cm⁴), IPE 270 (W_{el}=429 cm³, I=5790 cm⁴)…"
+"Datos de perfiles: IPE 240 (W_{el}=324 cm³, I=3892 cm⁴), IPE 270 (W_{el}=429…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado Viga biapoyada de 6 m de luz, acero S275 (f_{y}=275 MPa, γ_{M0}=1,05, E=210 GPa), que soporta una carga uniforme característica de 12 kN/m (toda variable). La segunda: dimensionar el perfil IPE comprobando resistencia y flecha (δ≤ L/300). Y la tercera: datos de perfiles: IPE 240 (W_{el}=324 cm³, I=3892 cm⁴), IPE 270 (W_{el}=429 cm³, I=5790 cm⁴), IPE 300 (W_{el}=557 cm³, I=8356 cm⁴). ✓ Ver solución paso a paso 1."
+"say": "La primera idea es esta: enunciado Viga biapoyada de 6 m de luz, acero S275 (f_{y}=275 MPa, γ_{M0}=1,05, E=210 GPa), que soporta una carga uniforme característica de 12 kN/m (toda variable). La segunda: dimensionar el perfil IPE comprobando resistencia y flecha (δ≤ L/300). Y la tercera: datos de perfiles: IPE 240 (W_{el}=324 cm³, I=3892 cm⁴), IPE 270 (W_{el}=429 cm³, I=5790 cm⁴), IPE 300 (W_{el}=557 cm³, I=8356 cm⁴). ✓ Ver solución paso a paso 1.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado Viga biapoyada de 6 m de luz, acero S275 (f_{y}=275 MPa, γ_{M0}=1,05, E=210 GPa)…",
+"Dimensionar el perfil IPE comprobando resistencia y flecha (δ≤ L/300).",
+"Datos de perfiles: IPE 240 (W_{el}=324 cm³, I=3892 cm⁴), IPE 270 (W_{el}=429 cm³, I=5790 cm⁴)…"
+]
 },
 {
 "t": "end",
