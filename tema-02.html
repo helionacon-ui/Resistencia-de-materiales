@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guía docente, apuntes, formularios y exámenes de 2021 a 2023) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Resistencia de Materiales</a><span class="sep">›</span><span>Elasticidad</span><span class="sep">›</span><span>T2 · Criterios de plasticidad y de rotura</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Elasticidad</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Conceptos fundamentales de elasticidad</a>
 <a aria-current="page" class="cur" href="tema-02.html" style="--tc:var(--c3)">T2 Criterios de plasticidad y de rotura</a>
 <div class="grp">Resistencia de Materiales</div>
@@ -163,6 +165,25 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
 <div class="sh"><span aria-hidden="true" class="badge">2</span><div class="shx"><p class="kick">Elasticidad · Tema 2</p><h2 id="t2">Criterios de plasticidad y de rotura</h2><div class="tags"><span class="tag">Elasticidad</span><span class="tag">1.ª prueba (40 %)</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>¿Cuándo falla un material dúctil?:</b> Un ensayo de tracción da el límite elástico σ<sub>e</sub> para un estado simple (una sola tensión).</li><li><b>Estados de tensión:</b> En un punto hay tensiones normales y tangenciales en cada plano.</li><li><b>Criterios de fallo para materiales dúctiles:</b> Falla si σ<sub>eq</sub>≥σ<sub>elástico</sub>.</li><li><b>Círculo de Mohr:</b> Representa las tensiones de todos los planos de un punto.</li><li><b>Lo que tienes que saber:</b> Von Mises en principales: σ<sub>eq</sub>=√(1/2[(σ<sub>1</sub>-σ<sub>2</sub>)<sup>2</sup>+(σ<sub>2</sub>-σ<sub>3</sub>)<sup>2</sup>+(σ<sub>3</sub>-σ<sub>1</sub>)<sup>2</sup>])≤σ<sub>e</sub>.</li></ul><div class="go"><a href="reels.html#r-t2-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t02"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 14 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\sigma\)</td><td>«sigma»</td><td>Tensión normal (Pa = N/m²): tira o comprime.</td></tr>
+<tr><td class="sym">\(\sigma_x\)</td><td>«sigma sub equis»</td><td>Tensión normal en la dirección \(x\).</td></tr>
+<tr><td class="sym">\(\tau\)</td><td>«tau»</td><td>Tensión tangencial (cortante).</td></tr>
+<tr><td class="sym">\(\tau_{xy}\)</td><td>«tau sub xy»</td><td>Tensión tangencial en el plano \(x\), dirección \(y\).</td></tr>
+<tr><td class="sym">\(\sigma_1\)</td><td>«sigma sub 1»</td><td>Tensión principal mayor (\(\sigma_1\ge\sigma_2\ge\sigma_3\)).</td></tr>
+<tr><td class="sym">\(\sigma_{eq}\)</td><td>«sigma sub eq»</td><td>Tensión equivalente (von Mises o Tresca).</td></tr>
+<tr><td class="sym">\(\sigma_e\)</td><td>«sigma sub e»</td><td>Límite elástico.</td></tr>
+<tr><td class="sym">\(\gamma\)</td><td>«gamma»</td><td>Deformación angular; \(\gamma_{M0}\) es un coeficiente de seguridad.</td></tr>
+<tr><td class="sym">\(M\)</td><td>«eme»</td><td>Momento flector.</td></tr>
+<tr><td class="sym">\(f_y\)</td><td>«efe sub i griega»</td><td>Límite elástico del acero.</td></tr>
+<tr><td class="sym">\(f_{yd}\)</td><td>«efe sub yd»</td><td>Límite elástico de cálculo, \(f_y/\gamma_{M0}\).</td></tr>
+<tr><td class="sym">\(\gamma_{M0}\)</td><td>«gamma sub M0»</td><td>Coeficiente parcial de seguridad del material.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\max\)</td><td>«máximo»</td><td>El mayor de los valores.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-02">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Calcular la tensión equivalente de von Mises y de Tresca a partir del estado tensional y comprobar si un punto plastifica o rompe.</p><p class="lede">Los ensayos dan un único número, el <b>límite elástico</b> \(\sigma_e\) en tracción simple. Pero en una pieza real el estado es triaxial. Un <b>criterio</b> convierte ese estado complejo en una <b>tensión equivalente</b> comparable con \(\sigma_e\).</p>
 <p class="run"><b>Von Mises:</b> (materiales dúctiles, el que usa el Eurocódigo): la plastificación depende de la <b>energía de distorsión</b>, no del cambio de volumen. Por eso una presión hidrostática pura (\(\sigma_1=\sigma_2=\sigma_3\)) nunca plastifica según este criterio. Es el criterio por defecto para acero.</p>
 <p class="run"><b>Tresca:</b> (también dúctiles): plastifica cuando la <b>tensión tangencial máxima</b> alcanza la del ensayo de tracción, es decir \(\sigma_1-\sigma_3=\sigma_e\). Es más <b>conservador</b> que von Mises (su hexágono está inscrito en la elipse de Mises): nunca da del lado inseguro, pero desaprovecha material.</p>

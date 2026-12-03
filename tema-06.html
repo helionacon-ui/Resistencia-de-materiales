@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2022-09">2022/23</time> (guía docente, apuntes, formularios y exámenes de 2021 a 2023) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Resistencia de Materiales</a><span class="sep">›</span><span>Resistencia de Materiales</span><span class="sep">›</span><span>T6 · Flexión pura y flexión desviada</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">Elasticidad</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Conceptos fundamentales de elasticidad</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 Criterios de plasticidad y de rotura</a>
 <div class="grp">Resistencia de Materiales</div>
@@ -163,6 +165,20 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c7);--tcs:var(--c7s)">
 <div class="sh"><span aria-hidden="true" class="badge">6</span><div class="shx"><p class="kick">Resistencia de Materiales · Tema 6</p><h2 id="t6">Flexión pura y flexión desviada</h2><div class="tags"><span class="tag">Resistencia de Materiales</span><span class="tag">2.ª prueba (60 %)</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Flexión: arriba comprime, abajo tira:</b> Al flectar una viga, las fibras de un lado se alargan (tracción) y las del otro se acortan (compresión); en medio hay una línea sin tensión: el eje…</li><li><b>Flexión desviada: dos flexiones superpuestas:</b> Si el momento no coincide con un eje principal, se descompone en M<sub>y</sub> y M<sub>z</sub> (cada uno produce su flexión recta) y se superpone …</li><li><b>Flexión pura:</b> En flexión pura no hay cortante ni axil, solo momento constante.</li><li><b>Viga de igual resistencia y tensiones de diseño:</b> Para dimensionar, se calcula W necesario a partir del momento máximo y de la tensión admisible: W≥ M<sub>max</sub>/σ<sub>adm</sub>.</li><li><b>Lo que tienes que saber:</b> Flexión pura recta: σ<sub>x</sub>=(M<sub>z</sub>)/(I<sub>z</sub>)y; σ<sub>max</sub>=(M<sub>z</sub>)/(W<sub>z</sub>) con W<sub>z</sub>=(I<sub>z</sub>)/c.</li></ul><div class="go"><a href="reels.html#r-t6-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t06"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 9 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\sigma\)</td><td>«sigma»</td><td>Tensión normal (Pa = N/m²): tira o comprime.</td></tr>
+<tr><td class="sym">\(\sigma_x\)</td><td>«sigma sub equis»</td><td>Tensión normal en la dirección \(x\).</td></tr>
+<tr><td class="sym">\(E\)</td><td>«e mayúscula»</td><td>Módulo de Young (rigidez del material, Pa).</td></tr>
+<tr><td class="sym">\(M\)</td><td>«eme»</td><td>Momento flector.</td></tr>
+<tr><td class="sym">\(M_z\)</td><td>«eme sub zeta»</td><td>Momento flector alrededor del eje \(z\).</td></tr>
+<tr><td class="sym">\(I_z\)</td><td>«i mayúscula sub zeta»</td><td>Momento de inercia de la sección respecto a \(z\).</td></tr>
+<tr><td class="sym">\(I_{yz}\)</td><td>«i mayúscula sub yz»</td><td>Producto de inercia.</td></tr>
+<tr><td class="sym">\(W\)</td><td>«uve doble»</td><td>Módulo resistente, \(I/y_{max}\).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-06">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> Calcular la distribución de tensiones normales producida por momentos flectores, localizar el eje neutro y resolver la flexión desviada con productos de inercia no nulos.</p><p class="lede">En <b>flexión pura</b> (sólo momento flector, sin axil ni cortante), la hipótesis de Navier da una distribución <b>lineal</b> de tensiones normales: nula en el eje neutro y máxima en las fibras extremas.</p>
 <p>\(\sigma_x=\dfrac{M_z}{I_z}\,y\)</p>
 <p>El <b>eje neutro</b> es la línea de tensión nula. En flexión pura según un eje principal, coincide con ese eje y pasa por el CDG.</p>
